@@ -39,6 +39,7 @@ Similar pages to track weekly (fill in and keep updated: handle, followers, what
 
 ## Root cause found (27 Nov 2026)
 Retention metrics showed skip rates of 80 to 100% (median about 90%) and average watch time of 0.8 to 2.9 s on our 15 s reels. Every reel got one test batch of 10 to 120 people, then stopped. The old reels opened on an empty dark frame or a small static card. Nothing stopped the scroll.
+Update 29 Nov: the fast format did NOT fix it. New-format reels (27 to 28 Nov) still had a median skip of about 95% and watch time of 1 to 2 s, though reach rose a little (65 to 81). So the opening frame was not the whole cause. Next hypothesis: a silent text card reads as a low-effort quote post. Top AI pages use a voice and real screens. Experiment from 29 Nov: voiceover (Kokoro TTS, generated on GitHub Actions by .github/workflows/tts.yml from voice/jobs.json; fast_reel.py takes a "voice" block and times each section to its line). Voiced reels are tagged "experiment": "voiced" in post.json. Compare their skip rate with unvoiced reels on the same days.
 Rules from now on:
 - Frame 0 shows the full hook in huge bold type on Haldi yellow. Never an empty, dark or faded first frame.
 - Something moves or changes at least every 0.5 s.
@@ -46,6 +47,7 @@ Rules from now on:
 - Use `tools/fast_reel.py` (kinds: fix, list, trick). The old reel_gen.py and slides_reel.py formats are retired.
 
 ## Formats (tools/)
+- **Voiceover:** add jobs to voice/jobs.json ({"id": folder, "voice": "af_heart", "speed": 1.12, "segments": [hook, section 2 line, section 3 line, CTA]}), push, run the tts workflow, then put {"voice": {"dir": "<clone>/voice/out", "id": folder, "durations": [...from voice/out/<id>.json]}} into the reel spec and render.
 - **Fast reels (current)** `python3 fast_reel.py spec.json out.mp4`. Examples: `tools/specs/example_fast_fix.json` (hook, bad prompt and generic reply stamped, better prompt and reply, CTA), `example_fast_list.json` (hook, one big card per item), `example_fast_trick.json` (hook, instead of, say this). Keep each card under about 90 characters and the hook under about 60.
 Older formats, kept for reference only:
 - **Prompt-fix reel** (`audio_gen.py` + `reel_gen.py`, spec like `tools/specs/example_prompt_reel.json`): hook, bad prompt, fix (3 items), better prompt, result, CTA. 15 s with original scored audio. Keep h1 under 30 characters (or 3 lines), p2 and o2 under about 100 characters each, so the payoff lands by about 12 s.
@@ -74,4 +76,5 @@ Never like, follow or comment from the user's personal profile. Never post anyth
 | 19 to 20 Nov | All reels: prompt-fix at noon, slide reels at 7 PM | Prompt-fix reels reached 26 to 57; slide reels 9 to 13; static reels 9. 0 shares, 0 follows. Prompt-fix wins. |
 | 16 to 21 Nov (full week) | Reels only from 19 Nov | Best: "5 prompts to save" slide list 84 reach, 1 save; prompt-fix 47 to 57; jobs stat 45. Worst: research news 9, tool explainer 14. 0 followers, 0 shares. Topic beats format: copyable lists, career pain, hard numbers win. |
 | 27 Nov | Root cause: skip rate 80 to 100%, avg watch 0.8 to 2.9 s. Rebuilt every queued reel (27 Nov to 9 Dec) in the fast format, and 3 reels a day from 27 Nov. | Judge on skip rate first: target under 60%. |
+| 29 Nov | Fast format result: skip still about 95%, watch 1 to 2 s, reach 65 to 81. First follower. Voice experiment: 10 voiced reels (all 9:30 PM slots 29 Nov to 5 Dec, plus 12:30 PM on 30 Nov, 1 Dec and 2 Dec). 7 PM stays unvoiced as the control. | (compare skip rate voiced vs unvoiced) |
 | 3 to 9 Dec (planned before the rebuild) | a = prompt-fix on career and study pain; b = "N prompts to save" lists plus 2 news (Google AI Plus deadline, AI in schools); c = new "One trick" 12 s reels (shorter test) | (fill from metrics) |

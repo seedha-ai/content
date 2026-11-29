@@ -195,13 +195,19 @@ def cta_frame(spec, t0, t):
     return im
 
 
+def vlen(spec, i, base, pad=0.3):
+    """section length: long enough for its voice line (if voiced) and never shorter than the silent design."""
+    v = spec.get("voice")
+    return max(base, v["durations"][i] + pad) if v else base
+
+
 def build(spec):
     k = spec["kind"]
     if k == "fix":
-        T = {"bad": 1.5}
-        T["good"] = T["bad"] + 0.3 + len(spec["bad_prompt"]) / 34 + 0.25 + 1.4
-        T["cta"] = T["good"] + 0.15 + len(spec["good_prompt"]) / 75 + 1.9
-        D = T["cta"] + 1.4
+        T = {"bad": vlen(spec, 0, 1.5, 0.15)}
+        T["good"] = T["bad"] + vlen(spec, 1, 0.3 + len(spec["bad_prompt"]) / 34 + 0.25 + 1.4)
+        T["cta"] = T["good"] + vlen(spec, 2, 0.15 + len(spec["good_prompt"]) / 75 + 1.9)
+        D = T["cta"] + vlen(spec, 3, 1.4, 0.25)
         cuts = [T["bad"], T["good"], T["cta"]]
         def frame(t):
             if t < T["bad"]: return hook_frame(spec, t)
@@ -219,8 +225,8 @@ def build(spec):
                 return card_frame(kk, tx, i, len(items), t0 + i * per, t, light=(i % 2 == 1))
             return cta_frame(spec, cuts[-1], t)
     elif k == "trick":
-        t0 = 1.5; t1 = t0 + 2.2; t2 = t1 + 2.8
-        cuts = [t0, t1, t2]; D = t2 + 1.4
+        t0 = vlen(spec, 0, 1.5, 0.15); t1 = t0 + vlen(spec, 1, 2.2); t2 = t1 + vlen(spec, 2, 2.8)
+        cuts = [t0, t1, t2]; D = t2 + vlen(spec, 3, 1.4, 0.25)
         def frame(t):
             if t < t0: return hook_frame(spec, t)
             if t < t1: return card_frame("Instead of", spec["bad"], 0, 2, t0, t)
@@ -231,11 +237,35 @@ def build(spec):
     return frame, D, cuts
 
 
+def mix_voice(wav, voice, starts):
+    """Lay each voice line at the start of its section; duck the music under it."""
+    import scipy.io.wavfile as wf
+    from scipy.signal import resample_poly
+    sr, m = wf.read(wav); m = m.astype(np.float32) / 32768
+    if m.ndim == 1: m = np.stack([m, m], 1)
+    v = np.zeros(len(m), np.float32)
+    for i, t in enumerate(starts[:len(voice["durations"])]):
+        vs, x = wf.read(os.path.join(voice["dir"], f"{voice['id']}_{i}.wav"))
+        x = x.astype(np.float32); x = x / 32768 if np.abs(x).max() > 1.5 else x
+        if x.ndim > 1: x = x.mean(1)
+        if vs != sr:
+            g = math.gcd(sr, vs); x = resample_poly(x, sr // g, vs // g)
+        a = int((t + 0.05) * sr); b = min(len(v), a + len(x))
+        if a < len(v): v[a:b] += x[: b - a]
+    env = np.convolve(np.abs(v), np.ones(4410) / 4410, mode="same")
+    duck = 1 - 0.72 * np.clip(env / (env.max() + 1e-9) * 6, 0, 1)
+    out = m * duck[:, None] * 0.9 + v[:, None] * (0.95 / (np.abs(v).max() + 1e-9))
+    out /= max(1.0, np.abs(out).max() / 0.95)
+    wf.write(wav, sr, (out * 32767).astype(np.int16))
+
+
 def render(spec, out):
     frame, D, cuts = build(spec)
     wav = out[:-4] + ".wav"
     subprocess.run(["python3", os.path.join(os.path.dirname(os.path.abspath(__file__)), "music.py"), wav, f"{D:.2f}",
                     str(spec.get("bpm", 118)), str(spec.get("tr", 0)), ",".join(f"{c:.3f}" for c in cuts)], check=True)
+    if spec.get("voice"):
+        mix_voice(wav, spec["voice"], [0.0] + cuts)
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                           "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
                           "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
