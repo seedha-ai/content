@@ -1,0 +1,112 @@
+[
+ {
+  "id": "2026-11-29-c",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Ask for steps, not essays.",
+   "Instead of: How do I start freelancing?",
+   "Say: Give me 5 steps to start freelancing this week, one line each.",
+   "Follow for one AI trick every day."
+  ]
+ },
+ {
+  "id": "2026-11-30-c",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Make it argue with you.",
+   "Instead of: Is my startup idea good?",
+   "Say: Give me 3 honest reasons my idea could fail, and how to test each.",
+   "Follow for one AI trick every day."
+  ]
+ },
+ {
+  "id": "2026-12-01-c",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Ask what they will ask.",
+   "Instead of: Prepare me for my interview.",
+   "Say: What 5 questions will they likely ask for this role? Then quiz me one by one.",
+   "Follow for one AI trick every day."
+  ]
+ },
+ {
+  "id": "2026-12-02-c",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Paste the rubric.",
+   "Instead of: Is my assignment good?",
+   "Say: Here is the marking rubric. Check my answer and list what is missing.",
+   "Follow for one AI trick every day."
+  ]
+ },
+ {
+  "id": "2026-12-03-c",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Stop saying make it better.",
+   "Instead of: Make it better.",
+   "Say: Make it shorter, more formal, and fix the grammar.",
+   "Follow for one AI trick every day."
+  ]
+ },
+ {
+  "id": "2026-12-04-c",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Never take the first answer.",
+   "Instead of: Write my bio.",
+   "Say: Write 3 different versions of my bio. Then I will pick one.",
+   "Follow for one AI trick every day."
+  ]
+ },
+ {
+  "id": "2026-12-05-c",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Let AI ask you first.",
+   "Instead of: Plan my study week.",
+   "Say: Before you answer, ask me 3 questions about my goals.",
+   "Follow for one AI trick every day."
+  ]
+ },
+ {
+  "id": "2026-11-30-a",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "AI wrote your code. You learned nothing.",
+   "Most people type: write code for fibonacci in python.",
+   "Type this instead. I am learning Python. No code. Give me one hint at a time for fibonacci, then review my try.",
+   "Save this, and send it to a friend."
+  ]
+ },
+ {
+  "id": "2026-12-01-a",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Viva tomorrow? Practise with AI tonight.",
+   "Most people type: explain my project.",
+   "Type this instead. Act as a strict viva examiner. Ask 10 questions on my project, one at a time. Score each out of 10.",
+   "Save this, and send it to a friend."
+  ]
+ },
+ {
+  "id": "2026-12-02-a",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "A 40 page PDF? Read it in 5 minutes.",
+   "Most people type: summarise this pdf.",
+   "Type this instead. Main point in one line, then 5 key facts with page numbers, then 3 questions to ask.",
+   "Save this, and send it to a friend."
+  ]
+ }
+]
