@@ -1,13 +1,79 @@
 {
- "at_ist": "2026-11-30 20:30",
+ "at_ist": "2026-12-01 20:30",
  "account": {
   "id": "17841480311440495",
   "followers_count": 1,
   "follows_count": 4,
-  "media_count": 32,
+  "media_count": 35,
   "username": "seedha.ai"
  },
  "posts": [
+  {
+   "id": "18111296384626516",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgZ-6STBnXm/",
+   "timestamp": "2026-12-01T13:30:02+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "Never paste these into AI:",
+   "insights": {
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0,
+    "ig_reels_video_view_total_time": 0,
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18104640752424312",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgZSR4gP2ql/",
+   "timestamp": "2026-12-01T07:00:02+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "Viva tomorrow? Do not reread the whole report. Practise answering.",
+   "insights": {
+    "ig_reels_avg_watch_time": 903,
+    "reels_skip_rate": 100,
+    "ig_reels_video_view_total_time": 1806,
+    "reach": 2,
+    "views": 2,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18117552083169752",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DgXrYyszona/",
+   "timestamp": "2026-11-30T16:00:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "Make it argue with you.",
+   "insights": {
+    "ig_reels_avg_watch_time": 845,
+    "reels_skip_rate": 100,
+    "ig_reels_video_view_total_time": 9298,
+    "reach": 10,
+    "views": 13,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "17996733924075555",
    "media_type": "VIDEO",
@@ -18,16 +84,16 @@
    "comments_count": 0,
    "hook": "Use AI for placement prep in 4 steps.",
    "insights": {
-    "ig_reels_avg_watch_time": 604,
-    "reels_skip_rate": 88.9,
-    "ig_reels_video_view_total_time": 4837,
-    "reach": 8,
-    "views": 9,
-    "saved": 0,
+    "ig_reels_avg_watch_time": 1025,
+    "reels_skip_rate": 94,
+    "ig_reels_video_view_total_time": 51264,
+    "reach": 48,
+    "views": 53,
+    "saved": 1,
     "shares": 0,
     "likes": 0,
     "comments": 0,
-    "total_interactions": 0
+    "total_interactions": 1
    }
   },
   {
@@ -40,11 +106,11 @@
    "comments_count": 0,
    "hook": "AI wrote your code. You learned nothing. That shows in interviews.",
    "insights": {
-    "ig_reels_avg_watch_time": 1621,
-    "reels_skip_rate": 96.2,
-    "ig_reels_video_view_total_time": 84336,
-    "reach": 41,
-    "views": 60,
+    "ig_reels_avg_watch_time": 1584,
+    "reels_skip_rate": 96.4,
+    "ig_reels_video_view_total_time": 87127,
+    "reach": 44,
+    "views": 63,
     "saved": 0,
     "shares": 0,
     "likes": 0,
