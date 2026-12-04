@@ -62,8 +62,9 @@ def handle(d, color):
 
 
 def hook_frame(spec, t):
-    im = Image.new("RGB", (W, H), HALDI); d = ImageDraw.Draw(im)
-    handle(d, INK)
+    im = Image.new("RGB", (W, H), INK); d = ImageDraw.Draw(im)
+    handle(d, MUTE)
+    d.rectangle([0, 0, W, 14], fill=HALDI)
     f, ls, s = fit(d, spec["hook"], W - 140, 900, start=168)
     words = " ".join(ls).split()
     # word-by-word pop; first 2 words visible at frame 0
@@ -74,17 +75,17 @@ def hook_frame(spec, t):
         lw = line.split(); x = (W - d.textlength(line, font=f)) / 2
         for w in lw:
             if k < shown:
-                d.text((x, y), w, font=f, fill=INK)
+                d.text((x, y), w, font=f, fill=CHALK)
             x += d.textlength(w + " ", font=f); k += 1
         y += s * 1.05
     if spec.get("sub"):
         f2, ls2, s2 = fit(d, spec["sub"], W - 200, 220, start=64, minsize=44, face=REG)
         yy = y + 40
         for l in ls2:
-            d.text((W // 2, yy), l, font=f2, fill=INK, anchor="ma"); yy += s2 * 1.2
+            d.text((W // 2, yy), l, font=f2, fill=MUTE, anchor="ma"); yy += s2 * 1.2
     # moving underline bar so the frame is never still
     bw = int((W - 280) * min(1, t / 1.2))
-    d.rectangle([140, H - 380, 140 + bw, H - 366], fill=INK)
+    d.rectangle([140, H - 380, 140 + bw, H - 366], fill=HALDI)
     z = 1.08 - 0.08 * ease(t / 1.4)  # push-in so frame 0 already moves
     if z > 1.001:
         zw, zh = int(W * z), int(H * z)
@@ -163,7 +164,8 @@ def fix_frame(spec, T, t):
 
 
 def card_frame(kicker, text, idx, total, t_in, t, light=False):
-    bg, fg = (CHALK, INK) if light else (INK, CHALK)
+    light = False  # brand: Ink Indigo backgrounds, Haldi only as accent
+    bg, fg = (INK, CHALK)
     im = Image.new("RGB", (W, H), bg); d = ImageDraw.Draw(im)
     handle(d, INK if light else MUTE)
     # progress dots
@@ -182,16 +184,17 @@ def card_frame(kicker, text, idx, total, t_in, t, light=False):
 
 
 def cta_frame(spec, t0, t):
-    im = Image.new("RGB", (W, H), HALDI); d = ImageDraw.Draw(im)
-    handle(d, INK)
+    im = Image.new("RGB", (W, H), INK); d = ImageDraw.Draw(im)
+    handle(d, MUTE)
+    d.rectangle([0, 0, W, 14], fill=HALDI)
     f, ls, s = fit(d, spec.get("cta", "Save this. Send it to a friend."), W - 160, 600, start=120)
     y = H // 2 - len(ls) * s * 1.05 / 2 - 80
     for l in ls:
-        d.text((W // 2, y), l, font=f, fill=INK, anchor="ma"); y += s * 1.05
+        d.text((W // 2, y), l, font=f, fill=CHALK, anchor="ma"); y += s * 1.05
     sc = pop(t0 + 0.2, t)
     if sc:
         f2 = BOLD(int(76 * min(1, sc)))
-        d.text((W // 2, y + 110), "Follow for 1 AI trick daily", font=f2, fill=INK, anchor="ma")
+        d.text((W // 2, y + 110), "Follow for 1 AI trick daily", font=f2, fill=HALDI, anchor="ma")
     return im
 
 
