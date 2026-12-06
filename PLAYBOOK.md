@@ -35,7 +35,12 @@ The publisher keeps itself running (each run starts the next). It prepares 60 mi
 Similar pages to track weekly (fill in and keep updated: handle, followers, what their top reels do):
 - @techsanku (375K): face-to-camera gadget and AI app demos under 60 s, many sponsored. 25K to 53.5M views. Lesson: demo the tool working.
 - @toolslab.ai (53.6K, faceless like us): viral = AI vs original visual comparisons (1.2M to 2.9M). Daily = "Don't pay until you see this" free vs paid lists, tool lists, same prompt in two tools. Typical 0.5K to 5K views.
-- @arvind.techies (374K), @techyrohit.ai (129K), @youcantoo.ai: Indian AI tech creators to review next week (Scrumball AI ranking, Nov 2026).
+- @arvind.techies (358K, 5% ER, 411K avg views): face plus a 3 to 4 word claim in huge type ("FACE NEVER CHANGES", "1 PHOTO = 12 ANGLES"), before/after AI edits.
+- @techyrohit.ai (123K): face plus one shouted word ("FINALLY") or a real screenshot with a red circle (Rs 250 convenience fee). Hinglish. 20K to 1.1M views.
+- @aiwithbhushan (272K, 654K avg views, 4.1% ER; added 6 Dec): red background, yellow block with a rupee number ("3.5 LAKH WITH NO SKILLS" 3.4M, "17 CR FROM FACELESS AI VIDEOS"). His plain explainer "What is GitHub?" got 4K. Lesson: a concrete number beats an explainer.
+- @tech.nerdd (233K; added 6 Dec): "AI, Tech, Simplified." Cinematic 3D product shots (11.9M to 18.4M), face plus ChatGPT logo (1.2M).
+- @decodewithavyay (213K), @youcantoo.ai: to review next.
+- Common first 3 s (6 Dec): a person or a real visual, a 2 to 4 word giant claim, voice from frame 0. Ours: text only. Source for follower counts: Scrumball ranking Dec 2026 and the profiles.
 
 ## Root cause found (27 Nov 2026)
 Retention metrics showed skip rates of 80 to 100% (median about 90%) and average watch time of 0.8 to 2.9 s on our 15 s reels. Every reel got one test batch of 10 to 120 people, then stopped. The old reels opened on an empty dark frame or a small static card. Nothing stopped the scroll.
@@ -46,6 +51,9 @@ Rules from now on:
 - Something moves or changes at least every 0.5 s.
 - 8 to 11 s total; the last frame loops into the first.
 - Use `tools/fast_reel.py` (kinds: fix, list, trick). The old reel_gen.py and slides_reel.py formats are retired.
+- From 10 Dec every reel is voiced (6 Dec decision). Hooks: short command (Stop / Never / Always + ChatGPT), 5 to 7 words. No "X tomorrow?" scenario hooks (5 Dec PPT and 1 Dec viva: reach 2 and 3, skip 100%).
+- Lists can be voiced too (6 Dec): segments = hook, one short line per item, CTA. Keep item lines under about 2 s each; voice lists at speed 1.2.
+- TTS fallback: Kokoro runs in the cloud container too (pip install kokoro-onnx soundfile; model files from the kokoro-onnx GitHub release; KOKORO_MODEL=... KOKORO_VOICES=... python3 scripts/tts.py). Use it when the Mac is unreachable.
 
 ## Formats (tools/)
 - **Voiceover:** add jobs to voice/jobs.json ({"id": folder, "voice": "af_heart", "speed": 1.12, "segments": [hook, section 2 line, section 3 line, CTA]}), push, run the tts workflow, then put {"voice": {"dir": "<clone>/voice/out", "id": folder, "durations": [...from voice/out/<id>.json]}} into the reel spec and render.
@@ -79,4 +87,5 @@ Never like, follow or comment from the user's personal profile. Never post anyth
 | 27 Nov | Root cause: skip rate 80 to 100%, avg watch 0.8 to 2.9 s. Rebuilt every queued reel (27 Nov to 9 Dec) in the fast format, and 3 reels a day from 27 Nov. | Judge on skip rate first: target under 60%. |
 | 29 Nov | Fast format result: skip still about 95%, watch 1 to 2 s, reach 65 to 81. First follower. Voice experiment: 10 voiced reels (all 9:30 PM slots 29 Nov to 5 Dec, plus 12:30 PM on 30 Nov, 1 Dec and 2 Dec). 7 PM stays unvoiced as the control. | (compare skip rate voiced vs unvoiced) |
 | 5 Dec | Voice result (n8 voiced vs n15 silent fast, 29 Nov to 4 Dec): median skip 91.7 vs 94, watch 1.7 s vs 1.4 s, reach 48.5 vs 45. Small win, not enough. Best two: 3 Dec 9:30 PM voiced trick (skip 65.7) and 4 Dec 7 PM silent list (skip 75.9, 2 shares). Owner asked for the brand theme: all queued reels (5 to 9 Dec) re-rendered on Ink Indigo. Followers still 1. | Keep voice on. Hook must earn the first 2 s. Seed audience needed. |
+| 6 Dec (week 29 Nov to 5 Dec) | Voiced n9 vs silent n10: median skip 91.4 vs 93.9, watch 1.8 s vs 1.3 s. By kind median skip/reach: trick 90.8/56, list 92.5/63, fix 96.2/44. Best: 4 Dec 9:30 PM voiced "Never take ChatGPT's first answer" skip 64.6, watch 3.2 s, reach 82. Worst: scenario hooks with "?" (reach 2 to 3, skip 100). Followers 1 to 1. | Voice wins: all 21 reels for 10 to 16 Dec voiced. a = fix, b = list, c = trick. New test on b: number-first hooks ("817 job offers in 1 day."), tag "voiced-numhook", vs voiced a/c without numbers. Judge 16 Dec on skip and watch. |
 | 3 to 9 Dec (planned before the rebuild) | a = prompt-fix on career and study pain; b = "N prompts to save" lists plus 2 news (Google AI Plus deadline, AI in schools); c = new "One trick" 12 s reels (shorter test) | (fill from metrics) |

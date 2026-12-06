@@ -217,15 +217,17 @@ def build(spec):
             if t < T["cta"]: return fix_frame(spec, T, t)
             return cta_frame(spec, T["cta"], t)
     elif k == "list":
-        items = spec["items"]; per = spec.get("per", 1.7)
-        t0 = 1.5; cuts = [t0 + i * per for i in range(len(items))] + [t0 + len(items) * per]
-        D = cuts[-1] + 1.4
+        items = spec["items"]; per = spec.get("per", 1.7); n = len(items)
+        # voiced lists: segments = hook, one line per item, CTA (each section fits its line)
+        t0 = vlen(spec, 0, 1.5, 0.15); cuts = [t0]
+        for i in range(n): cuts.append(cuts[-1] + vlen(spec, i + 1, per))
+        D = cuts[-1] + vlen(spec, n + 1, 1.4, 0.25)
         def frame(t):
             if t < t0: return hook_frame(spec, t)
-            i = int((t - t0) // per)
-            if i < len(items):
-                kk, tx = items[i]
-                return card_frame(kk, tx, i, len(items), t0 + i * per, t, light=(i % 2 == 1))
+            for i in range(n):
+                if t < cuts[i + 1]:
+                    kk, tx = items[i]
+                    return card_frame(kk, tx, i, n, cuts[i], t, light=(i % 2 == 1))
             return cta_frame(spec, cuts[-1], t)
     elif k == "trick":
         t0 = vlen(spec, 0, 1.5, 0.15); t1 = t0 + vlen(spec, 1, 2.2); t2 = t1 + vlen(spec, 2, 2.8)

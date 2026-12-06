@@ -1,0 +1,8 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "caption": "Paste the source first.\n\nInstead of: What is in unit 3 of my syllabus?\nSay: Here is my unit 3 syllabus: [paste]. Make 10 flashcards only from this text.\n\nAI does not know your syllabus. Give it the text and it stops guessing.\n\nSend this to a friend who uses ChatGPT.\n\n#chatgpt #aitips #prompts #students #ai #seedhaai",
+ "experiment": "voiced"
+}

@@ -1,0 +1,8 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "caption": "Stop memorising SQL joins. See them.\n\nPrompt to copy:\nMake 2 tiny tables, students and marks. Show one INNER JOIN and one LEFT JOIN with the output. Then ask me 2 questions to check I understood.\n\nSend this to a friend preparing for placements.\n\n#chatgpt #aitips #students #freshers #ai #seedhaai",
+ "experiment": "voiced"
+}

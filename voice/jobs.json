@@ -108,5 +108,250 @@
    "Type this instead. Main point in one line, then 5 key facts with page numbers, then 3 questions to ask.",
    "Save this, and send it to a friend."
   ]
+ },
+ {
+  "id": "2026-12-10-a",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Stop saying I am hardworking.",
+   "Most people type: tell me about yourself answer.",
+   "Type this instead. Write a 45 second answer for my role. Use my real internship and skills.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-10-b",
+  "voice": "af_heart",
+  "speed": 1.2,
+  "segments": [
+   "817 job offers in one day.",
+   "IIT Kanpur, day one. Highest ever.",
+   "Top offers: about 2.6 crore.",
+   "AI and ML jobs: up 32 percent.",
+   "Your move: one AI project.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-10-c",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Stop asking AI yes or no.",
+   "Instead of: Is my resume good?",
+   "Say: Score my resume out of 10 for a fresher analyst role. Show the 3 weakest lines.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-11-a",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Stop copying the whole lecture.",
+   "Most people type: make notes on thermodynamics.",
+   "Type this instead. Turn this transcript into one page: 5 key ideas, 3 formulas, 2 exam questions.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-11-b",
+  "voice": "af_heart",
+  "speed": 1.2,
+  "segments": [
+   "One research paper. Ten minutes. Four prompts.",
+   "Explain the main idea in 3 lines.",
+   "What problem does it solve, and how?",
+   "List the key results, with page numbers.",
+   "What are its limits?",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-11-c",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Give ChatGPT a job first.",
+   "Instead of: Explain recursion.",
+   "Say: You are my patient senior. Explain recursion with one real example, then quiz me.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-12-a",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Stop memorising SQL joins.",
+   "Most people type: explain sql joins.",
+   "Type this instead. Make 2 tiny tables and show one inner join and one left join, with the output.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-12-b",
+  "voice": "af_heart",
+  "speed": 1.2,
+  "segments": [
+   "Three prompts. Seven days. One internship.",
+   "Find 15 startups hiring interns.",
+   "Tailor my resume to this job post.",
+   "Write a short follow up.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-12-c",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Always ask for an example.",
+   "Instead of: What is overfitting?",
+   "Say: Explain overfitting in 2 lines, then give one example from cricket.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-13-a",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Stop guessing where your money goes.",
+   "Most people type: make a budget.",
+   "Type this instead. My stipend is 15,000. Rent and food are fixed. Make a budget that saves 2,000, in a table.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-13-b",
+  "voice": "af_heart",
+  "speed": 1.2,
+  "segments": [
+   "Four prompts for your first week at work.",
+   "Explain these office words I keep hearing.",
+   "Turn my manager's notes into a to do list.",
+   "Write a short, polite reply to this email.",
+   "Plan my first 30 days in this role.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-13-c",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Paste the source first.",
+   "Instead of: What is in unit 3 of my syllabus?",
+   "Say: Here is my unit 3 syllabus. Make 10 flashcards only from this text.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-14-a",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Stop reading 50 job posts.",
+   "Most people type: skills needed for data analyst job.",
+   "Type this instead. Here is the job post and my resume. Which 5 skills does it want, and which am I missing?",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-14-b",
+  "voice": "af_heart",
+  "speed": 1.2,
+  "segments": [
+   "25 minutes. Four prompts. Zero excuses.",
+   "Break this chapter into 4 parts.",
+   "Give me one tiny task to start.",
+   "Quiz me on part one.",
+   "Explain only what I got wrong.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-14-c",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Never trust AI maths without steps.",
+   "Instead of: What is 15% of 840?",
+   "Say: Solve 15% of 840 step by step, then check the answer a different way.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-15-a",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Stop group project chaos.",
+   "Most people type: how to do a group project.",
+   "Type this instead. We are 4 people, due in 10 days. Split it into tasks, owners and deadlines, in a table.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-15-b",
+  "voice": "af_heart",
+  "speed": 1.2,
+  "segments": [
+   "2027 in four prompts.",
+   "Ask me 5 questions about 2027.",
+   "Turn my answers into 3 goals.",
+   "Break each goal into monthly steps.",
+   "Make a weekly check in.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-15-c",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Stop sending robot emails.",
+   "Instead of: Write a leave email.",
+   "Say: Write a 3 line leave email to my manager. Polite, not formal. Reason: family function on Friday.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-16-a",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Stop writing a boring internship report.",
+   "Most people type: write internship report.",
+   "Type this instead. Turn my weekly notes into a report: summary, 3 projects with results, what I learned.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-16-b",
+  "voice": "af_heart",
+  "speed": 1.2,
+  "segments": [
+   "Five words. Better AI answers.",
+   "Step by step.",
+   "In a table.",
+   "For a beginner.",
+   "With an example.",
+   "One line each.",
+   "Send this to a friend who needs it."
+  ]
+ },
+ {
+  "id": "2026-12-16-c",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "segments": [
+   "Give ChatGPT your deadline.",
+   "Instead of: Help me study DBMS.",
+   "Say: My DBMS exam is in 4 days. I have 2 hours a day. Make a day by day plan.",
+   "Send this to a friend who needs it."
+  ]
  }
 ]
