@@ -1,24 +1,15 @@
 {
- "updated_ist": "2026-12-08 12:30",
- "queued_count": 26,
+ "updated_ist": "2026-12-08 19:00",
+ "queued_count": 25,
  "queued_days": 9,
  "last_queued_day": "2026-12-16",
  "next": {
-  "folder": "2026-12-08-b",
-  "due_ist": "2026-12-08 19:00",
+  "folder": "2026-12-08-c",
+  "due_ist": "2026-12-08 21:30",
   "status": "queued"
  },
  "failed": [],
  "recent_published": [
-  {
-   "folder": "2026-12-06-b",
-   "due_ist": "2026-12-06 19:00",
-   "status": "published",
-   "media_id": "17892033966689573",
-   "id": "17892033966689573",
-   "permalink": "https://www.instagram.com/reel/Dgm24pnzXx_/",
-   "timestamp": "2026-12-06T13:30:03+0000"
-  },
   {
    "folder": "2026-12-06-c",
    "due_ist": "2026-12-06 21:30",
@@ -63,6 +54,15 @@
    "id": "18144909985748096",
    "permalink": "https://www.instagram.com/reel/DgrT2AmzdyA/",
    "timestamp": "2026-12-08T07:00:03+0000"
+  },
+  {
+   "folder": "2026-12-08-b",
+   "due_ist": "2026-12-08 19:00",
+   "status": "published",
+   "media_id": "18349902316286055",
+   "id": "18349902316286055",
+   "permalink": "https://www.instagram.com/reel/DgsAegoqPbj/",
+   "timestamp": "2026-12-08T13:30:03+0000"
   }
  ]
 }
