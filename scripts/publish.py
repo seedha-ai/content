@@ -92,7 +92,7 @@ def due_folder():
         at = slot_time(f)
         if at is None or now < at - datetime.timedelta(minutes=PREP_MIN):
             continue
-        if not (f / "post.json").exists() or (f / "published.json").exists():
+        if not (f / "post.json").exists() or (f / "published.json").exists() or (f / "held.json").exists():
             continue
         fj = f / "failed.json"
         if fj.exists() and json.loads(fj.read_text()).get("attempts", 0) >= 2:
@@ -220,7 +220,7 @@ def write_status():
         at = slot_time(f)
         if at is None or not (f / "post.json").exists():
             continue
-        st = "published" if (f / "published.json").exists() else ("failed" if (f / "failed.json").exists() else "queued")
+        st = "published" if (f / "published.json").exists() else ("held" if (f / "held.json").exists() else ("failed" if (f / "failed.json").exists() else "queued"))
         row = {"folder": f.name, "due_ist": at.strftime("%Y-%m-%d %H:%M"), "status": st}
         if st == "published":
             row.update(json.loads((f / "published.json").read_text()))
