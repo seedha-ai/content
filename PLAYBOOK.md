@@ -82,12 +82,13 @@ Never like, follow or comment from the user's personal profile. Never post anyth
 Facts: followers 2 after 26 days and 65 posts. Median reach per reel fell from 50 (27 Nov to 4 Dec) to 6.5 (5 to 11 Dec). Skip rate about 93% in both weeks, watch 1.2 to 1.6 s. 0 shares in the last week.
 Read: Instagram gave the new account a test boost, saw 93% skips on 3 near-identical text reels a day, and stopped testing us. Tweaks (colour, voice, length) did not move skip rate. The format itself fails: animated text cards on a plain background with a synthetic beat look like every templated page, and the page speaks English while Indian students scroll in Hinglish.
 Decisions:
-1. 1 reel a day at 7 PM IST from 12 Dec (extra slots held with held.json, not deleted). Quality over volume until skip rate is under 75%.
+1. Volume (owner decision, 12 Dec): keep 3 reels a day (12:30, 19:00, 21:30 IST); more if data supports it. Never drop to 1 a day. Improve the content every day instead.
 2. New format "Real demo": show the actual AI result on screen (phone-style chat with the real answer, a before vs after), Hinglish voiceover, captions, answer visible inside 2 s. No intro card.
 3. Trending audio: test Instagram's Audio API (audio attached at publish) against our own beat.
 4. Carousels back as a second format (saves and shares) once reels recover.
 5. Daily report tracks growth only (followers, reach, skip, shares) and the one change made; posting status only when something failed.
 6. Every commit is authored seedha-bot. Never commit with a personal name or email.
+7. Daily loop (every evening): read metrics, check competitors and news, change the next day's 3 reels when the data says so, push, report growth. Load the relevant skills from the skills repo for every run.
 Blocking checks for the owner: Account Status (recommendation eligibility), and a first push from anonymous accounts.
 
 ## Experiment log
@@ -101,5 +102,5 @@ Blocking checks for the owner: Account Status (recommendation eligibility), and 
 | 5 Dec | Voice result (n8 voiced vs n15 silent fast, 29 Nov to 4 Dec): median skip 91.7 vs 94, watch 1.7 s vs 1.4 s, reach 48.5 vs 45. Small win, not enough. Best two: 3 Dec 9:30 PM voiced trick (skip 65.7) and 4 Dec 7 PM silent list (skip 75.9, 2 shares). Owner asked for the brand theme: all queued reels (5 to 9 Dec) re-rendered on Ink Indigo. Followers still 1. | Keep voice on. Hook must earn the first 2 s. Seed audience needed. |
 | 6 Dec (week 29 Nov to 5 Dec) | Voiced n9 vs silent n10: median skip 91.4 vs 93.9, watch 1.8 s vs 1.3 s. By kind median skip/reach: trick 90.8/56, list 92.5/63, fix 96.2/44. Best: 4 Dec 9:30 PM voiced "Never take ChatGPT's first answer" skip 64.6, watch 3.2 s, reach 82. Worst: scenario hooks with "?" (reach 2 to 3, skip 100). Followers 1 to 1. | Voice wins: all 21 reels for 10 to 16 Dec voiced. a = fix, b = list, c = trick. New test on b: number-first hooks ("817 job offers in 1 day."), tag "voiced-numhook", vs voiced a/c without numbers. Judge 16 Dec on skip and watch. |
 | 9 Dec (mid-week, reels 2 to 8 Dec) | Voiced n5 vs silent n14: median skip 90 vs 92.5, watch 2.1 s vs 1.3 s, reach 66 vs 21.5; shares/1k 0 vs 4.7, saves/1k 2.8 vs 4.7. Silent reels 7 to 8 Dec collapsed to reach 1 to 18 (skip 89 to 100). Skip gap under 15 points, so no queue rebuild; 10 to 16 Dec already all voiced with command and number hooks. Followers 2. | Voice triples reach but skip still about 90. Judge voiced-numhook on 16 Dec. |
-| 12 Dec | Reset: reach 50 to 6.5 per reel, followers 2. Cut to 1 a day, new Real demo format, Hinglish voice, Audio API test. | (judge on skip rate and reach) |
+| 12 Dec | Reset: reach 50 to 6.5 per reel, followers 2. 3 a day kept (owner), new Real demo format, Hinglish voice, Audio API test. | (judge on skip rate and reach) |
 | 3 to 9 Dec (planned before the rebuild) | a = prompt-fix on career and study pain; b = "N prompts to save" lists plus 2 news (Google AI Plus deadline, AI in schools); c = new "One trick" 12 s reels (shorter test) | (fill from metrics) |
