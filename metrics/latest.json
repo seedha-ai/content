@@ -1,13 +1,79 @@
 {
- "at_ist": "2026-12-11 20:31",
+ "at_ist": "2026-12-12 20:32",
  "account": {
   "id": "17841480311440495",
   "followers_count": 2,
   "follows_count": 5,
-  "media_count": 65,
+  "media_count": 68,
   "username": "seedha.ai"
  },
  "posts": [
+  {
+   "id": "18116772632134342",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg2Tp9VT-fr/",
+   "timestamp": "2026-12-12T13:30:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "3 prompts. 7 days. 1 internship.",
+   "insights": {
+    "ig_reels_avg_watch_time": 919,
+    "reels_skip_rate": 100,
+    "ig_reels_video_view_total_time": 1839,
+    "reach": 2,
+    "views": 3,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18129315124913221",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg1nBdkNdUP/",
+   "timestamp": "2026-12-12T07:00:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "Stop memorising SQL joins. See them.",
+   "insights": {
+    "ig_reels_avg_watch_time": 1255,
+    "reels_skip_rate": 100,
+    "ig_reels_video_view_total_time": 12554,
+    "reach": 8,
+    "views": 11,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18490756387114918",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg0ALEBscW_/",
+   "timestamp": "2026-12-11T16:00:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "Give ChatGPT a job first.",
+   "insights": {
+    "ig_reels_avg_watch_time": 571,
+    "reels_skip_rate": 100,
+    "ig_reels_video_view_total_time": 2284,
+    "reach": 4,
+    "views": 5,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18123020939086120",
    "media_type": "VIDEO",
@@ -18,16 +84,16 @@
    "comments_count": 0,
    "hook": "1 research paper. 10 minutes. 4 prompts.",
    "insights": {
-    "ig_reels_avg_watch_time": 1189,
-    "reels_skip_rate": 87.5,
-    "ig_reels_video_view_total_time": 9517,
-    "reach": 7,
-    "views": 8,
-    "saved": 0,
+    "ig_reels_avg_watch_time": 1538,
+    "reels_skip_rate": 93.8,
+    "ig_reels_video_view_total_time": 98475,
+    "reach": 61,
+    "views": 73,
+    "saved": 2,
     "shares": 0,
     "likes": 0,
     "comments": 0,
-    "total_interactions": 0
+    "total_interactions": 2
    }
   },
   {
@@ -40,11 +106,11 @@
    "comments_count": 0,
    "hook": "Stop copying the whole lecture.",
    "insights": {
-    "ig_reels_avg_watch_time": 1247,
-    "reels_skip_rate": 93.3,
-    "ig_reels_video_view_total_time": 18709,
-    "reach": 13,
-    "views": 16,
+    "ig_reels_avg_watch_time": 1261,
+    "reels_skip_rate": 90.5,
+    "ig_reels_video_view_total_time": 26485,
+    "reach": 19,
+    "views": 22,
     "saved": 0,
     "shares": 0,
     "likes": 0,
