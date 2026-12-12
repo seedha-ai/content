@@ -1,0 +1,8 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "caption": "Tell AI what to skip.\n\nCopy this prompt:\nWrite a 3-line fest post. No emojis, no hype words, no hashtags. Date, venue, how to join: <paste>\n\nThe fest details are an example. 'No hype words' also works for emails and bios.\n\nSave this. Send it to your college club.\n\n#promptengineering #chatgpt #collegefest #contentwriting #aiforstudents #seedhaai",
+ "experiment": "demo-v2"
+}

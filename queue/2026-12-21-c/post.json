@@ -1,0 +1,8 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "caption": "Rs 4 lakh loan. Real cost?\n\nCopy this prompt:\nEducation loan Rs <amount> at <rate>% for <years> years. What is my EMI and total interest?\n\nExample uses 10% a year, 60 monthly EMIs, repayment starting right away. Interest during the study period and your bank's rate will change it.\n\nSave this. Send it to the friend planning a loan for masters.\n\n#educationloan #moneytips #emi #chatgpt #aiforstudents #seedhaai",
+ "experiment": "demo-v2"
+}

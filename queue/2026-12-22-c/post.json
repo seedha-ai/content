@@ -1,0 +1,8 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "caption": "Explain your project in 60s.\n\nCopy this prompt:\nTurn my project into a 60-second answer: problem, what I built, my part, result. Notes: <paste>\n\nThe project on screen is an example. Only claim the part you actually did.\n\nSave this. Send it to your project partner.\n\n#projects #placements #interviewtips #engineering #chatgpt #seedhaai",
+ "experiment": "demo-v2"
+}

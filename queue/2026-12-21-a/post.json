@@ -1,0 +1,8 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "caption": "Make AI ask you first.\n\nCopy this prompt:\nI want <thing>. Before answering, ask me 5 questions, one at a time.\n\nThis one line works for plans, resumes and project ideas.\n\nSave this. Send it to the friend who says AI gives boring answers.\n\n#promptengineering #chatgpt #studyroutine #aiforstudents #aitools #seedhaai",
+ "experiment": "demo-v2"
+}

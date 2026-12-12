@@ -1,0 +1,8 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "caption": "5 years of papers. 1 pattern.\n\nCopy this prompt:\nHere are 5 years of question papers. Count which topics repeat. Rank them. Papers: <paste>\n\nThe counts on screen are an example. Paste your own papers. Repeats are a priority list, not a guarantee.\n\nSave this. Send it to your study group.\n\n#examprep #pyq #studytips #chatgpt #engineering #seedhaai",
+ "experiment": "demo-v2"
+}
