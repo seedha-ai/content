@@ -96,7 +96,8 @@ Blocking checks for the owner: Account Status (recommendation eligibility), and 
 ## 12 Dec takeover plan (v2)
 - fast_reel.py retired (7 to 11 Dec reach 1 to 13, skip 80 to 100%). Never rebuild an old fast_reel reel.
 - Every reel = tools/demo_reel.py v6 "Real demo": the strong AI answer visible at frame 0, then the weak prompt vs the strong prompt. The reply font auto-fits so no text is cut off.
-- Series chip on every reel as the reason to follow: MONEY / PLACEMENTS / EXAMS / COLLEGE / LIFE WITH AI #n, PROMPT UPGRADES #n. Numbers keep counting per series. Used so far: MONEY #1, PLACEMENTS #1 to #3, EXAMS #1 to #3, COLLEGE #1, LIFE #1, PROMPT UPGRADES #1.
+- Series chip on every reel as the reason to follow: MONEY / PLACEMENTS / EXAMS / COLLEGE / LIFE WITH AI #n, PROMPT UPGRADES #n. Numbers keep counting per series. Used so far: MONEY #1 to #3, PLACEMENTS #1 to #5, EXAMS #1 to #5, COLLEGE #1 to #2, LIFE #1 to #2, PROMPT UPGRADES #1 to #2 (queued through 19 Dec). Next numbers: MONEY #4, PLACEMENTS #6, EXAMS #6, COLLEGE #3, LIFE #3, PROMPT UPGRADES #3.
+- Away plan: owner away 15 to 23 Dec. Queue must reach 26 Dec (3 a day) by the 14 Dec run.
 - Hook: 6 words or fewer, 2 lines max, a concrete number or a sharp contrast. hook_size 112.
 - On-screen text English-led (owner wants premium, light Hinglish). Voice Hinglish (Kokoro hf_alpha, lang hi, Devanagari, speed 1.15). Captions (caps) in Roman Hinglish, one per voice line.
 - The font has no Rupee or tick glyph: write "Rs" and "Correct" on screen.

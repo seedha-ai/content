@@ -1,0 +1,9 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "experiment": "demo-v2",
+ "series": "PROMPT UPGRADES #2",
+ "caption": "1 answer? Ask for 3.\n\nCopy this prompt:\nGive me 3 <things> for <task>: one formal, one short, one bold. Then pick one and say why.\n\nWorks for captions, headlines, project names, anything with one right answer missing.\n\nSave this. Send it to the friend sending 20 applications this week.\n\n#promptengineering #chatgpt #internship #jobsearch #aiforstudents #seedhaai"
+}
