@@ -3,6 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "25 minutes. 4 prompts. Zero excuses.\n\n1. Break this chapter into 4 parts I can study in 25 minutes each: [paste contents].\n2. Give me 1 tiny task I can start in 2 minutes.\n3. Quiz me on part 1. 5 questions, one at a time.\n4. What did I get wrong? Explain only that.\n\nPhone in another room. Timer on.\n\nSend this to your study partner.\n\n#chatgpt #aiprompts #students #careers #ai #seedhaai",
- "experiment": "voiced-numhook"
+ "experiment": "demo-v2",
+ "series": "EXAMS WITH AI #1",
+ "caption": "1 chapter. 4 x 25 minutes.\n\nCopy this prompt:\nSplit this chapter into 4 parts of 25 minutes each. For each part: 3 key points and 2 quick questions. Chapter: <paste>\n\nAnswer the questions without looking. That is where it sticks.\n\nSave this. Send it to your study partner before the next test.\n\n#studytips #examprep #chatgpt #aiforstudents #pomodoro #seedhaai"
 }

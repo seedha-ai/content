@@ -3,6 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "Stop guessing where your money goes.\n\nPrompt to copy:\nMy monthly income is Rs [amount]. Fixed costs: [rent], [food], [travel]. Make a simple monthly budget that saves Rs [amount]. Show it as a table.\n\nThe numbers in the reel are an example. Use your own.\n\nSend this to a friend who just got their first stipend.\n\n#chatgpt #aitips #students #freshers #ai #seedhaai",
- "experiment": "voiced"
+ "experiment": "demo-v2",
+ "series": "MONEY WITH AI #1",
+ "caption": "Where did my Rs 15,000 go?\n\nCopy this prompt:\nIncome Rs <amount>. Rent <x>, food <x>, travel <x>, food delivery <x>, subscriptions <x>. Show where my money leaks and give me a 50/30/20 split.\n\nUse your real numbers. The math is only as good as what you type.\n\nSave this. Send it to your roommate who is broke by the 20th.\n\n#moneytips #budgeting #chatgpt #aiforstudents #personalfinance #seedhaai"
 }

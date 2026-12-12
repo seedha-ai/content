@@ -3,6 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "Give ChatGPT your deadline.\n\nInstead of: Help me study DBMS.\nSay: My [subject] exam is in [days] days. I have [hours] hours a day. Make a day by day plan with one revision day.\n\nTime and deadline turn advice into a plan.\n\nSend this to a friend who uses ChatGPT.\n\n#chatgpt #aitips #prompts #students #ai #seedhaai",
- "experiment": "voiced"
+ "experiment": "demo-v2",
+ "series": "EXAMS WITH AI #3",
+ "caption": "Exam in 3 days? Do this.\n\nCopy this prompt:\nMy <subject> exam is in <N> days. I study <hours> hours a day. Syllabus: <paste>. Make a day-wise plan, high-weightage topics first, with a revision slot.\n\nPaste your real syllabus and past papers so it knows what carries marks.\n\nSave this. Send it to your class group the night before.\n\n#examprep #dbms #studytips #chatgpt #engineering #seedhaai"
 }

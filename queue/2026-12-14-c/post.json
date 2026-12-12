@@ -3,6 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "Never trust AI maths without steps.\n\nInstead of: What is 15% of 840?\nSay: Solve it step by step, then check the answer a different way.\n\nIf the two answers differ, something is wrong. (It is 126.)\n\nSend this to a friend who uses ChatGPT.\n\n#chatgpt #aitips #prompts #students #ai #seedhaai",
- "experiment": "voiced"
+ "experiment": "demo-v2",
+ "series": "EXAMS WITH AI #2",
+ "caption": "AI can get maths wrong\n\nCopy this prompt:\nSolve step by step: <your question>. Then check your answer a second way.\n\nAI can slip on arithmetic. Asking for steps and a second check catches it.\n\nSave this. Send it to your commerce friend before the accounts exam.\n\n#maths #gst #chatgpt #aiforstudents #commerce #seedhaai"
 }

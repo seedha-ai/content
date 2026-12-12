@@ -3,6 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "Stop group project chaos.\n\nPrompt to copy:\nWe are [number] people. Our project is [topic], due in [days] days. Split it into tasks with an owner and a deadline for each. Keep one day for review. Show it as a table.\n\nPaste the table in your group chat.\n\nSend this to your project group.\n\n#chatgpt #aitips #students #freshers #ai #seedhaai",
- "experiment": "voiced"
+ "experiment": "demo-v2",
+ "series": "COLLEGE WITH AI #1",
+ "caption": "Group project. Zero chaos.\n\nCopy this prompt:\nWe are <N> people. Project: <topic>, due in <days> days. Split the work by role, give each person 3 tasks with dates, and add 2 check-in days.\n\nPaste the plan in the group chat. Nobody can say they did not know.\n\nSave this. Send it to your project group right now.\n\n#collegelife #groupproject #chatgpt #aiforstudents #productivity #seedhaai"
 }

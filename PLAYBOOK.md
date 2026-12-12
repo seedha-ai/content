@@ -93,6 +93,18 @@ Decisions:
 9. Format tool for the Real demo: tools/demo_reel.py (spec: hook, bad_prompt, bad_reply, bad_stamp, good_prompt, good_reply with \n line breaks, cta, caps[4] Roman Hinglish captions, voice). Hinglish voice: Kokoro voice hf_alpha, lang "hi", Devanagari text in voice/jobs.json; captions in Roman Hinglish. First two: 13 Dec 7 PM (resume bullet) and 9:30 PM (exam plan), tag "demo-hinglish".
 Blocking checks for the owner: Account Status (recommendation eligibility), and a first push from anonymous accounts.
 
+## 12 Dec takeover plan (v2)
+- fast_reel.py retired (7 to 11 Dec reach 1 to 13, skip 80 to 100%). Never rebuild an old fast_reel reel.
+- Every reel = tools/demo_reel.py v6 "Real demo": the strong AI answer visible at frame 0, then the weak prompt vs the strong prompt. The reply font auto-fits so no text is cut off.
+- Series chip on every reel as the reason to follow: MONEY / PLACEMENTS / EXAMS / COLLEGE / LIFE WITH AI #n, PROMPT UPGRADES #n. Numbers keep counting per series. Used so far: MONEY #1, PLACEMENTS #1 to #3, EXAMS #1 to #3, COLLEGE #1, LIFE #1, PROMPT UPGRADES #1.
+- Hook: 6 words or fewer, 2 lines max, a concrete number or a sharp contrast. hook_size 112.
+- On-screen text English-led (owner wants premium, light Hinglish). Voice Hinglish (Kokoro hf_alpha, lang hi, Devanagari, speed 1.15). Captions (caps) in Roman Hinglish, one per voice line.
+- The font has no Rupee or tick glyph: write "Rs" and "Correct" on screen.
+- good_reply: 4 short lines max. Never present invented results as fact (example outputs are illustrative; no fake "AI got it wrong" claims).
+- Scoreboard 13 to 19 Dec: median skip under 80% (baseline 93), median watch 3 s+ (baseline 1.2), median reach 50+ (baseline 6.5), 1+ share a day, profile visits above 0, followers 2 to 20.
+- If after 6 v2 reels median skip is still over 90%: change the frame-0 visual (before/after split screen or screen-recording look), not the topic.
+- Comparison: 13 Dec 7 PM and 9:30 PM are "demo-hinglish" (v5, no chip); the rest of 13 to 16 Dec are "demo-v2".
+
 ## Experiment log
 | Week | Change | Result |
 |---|---|---|
@@ -104,5 +116,6 @@ Blocking checks for the owner: Account Status (recommendation eligibility), and 
 | 5 Dec | Voice result (n8 voiced vs n15 silent fast, 29 Nov to 4 Dec): median skip 91.7 vs 94, watch 1.7 s vs 1.4 s, reach 48.5 vs 45. Small win, not enough. Best two: 3 Dec 9:30 PM voiced trick (skip 65.7) and 4 Dec 7 PM silent list (skip 75.9, 2 shares). Owner asked for the brand theme: all queued reels (5 to 9 Dec) re-rendered on Ink Indigo. Followers still 1. | Keep voice on. Hook must earn the first 2 s. Seed audience needed. |
 | 6 Dec (week 29 Nov to 5 Dec) | Voiced n9 vs silent n10: median skip 91.4 vs 93.9, watch 1.8 s vs 1.3 s. By kind median skip/reach: trick 90.8/56, list 92.5/63, fix 96.2/44. Best: 4 Dec 9:30 PM voiced "Never take ChatGPT's first answer" skip 64.6, watch 3.2 s, reach 82. Worst: scenario hooks with "?" (reach 2 to 3, skip 100). Followers 1 to 1. | Voice wins: all 21 reels for 10 to 16 Dec voiced. a = fix, b = list, c = trick. New test on b: number-first hooks ("817 job offers in 1 day."), tag "voiced-numhook", vs voiced a/c without numbers. Judge 16 Dec on skip and watch. |
 | 9 Dec (mid-week, reels 2 to 8 Dec) | Voiced n5 vs silent n14: median skip 90 vs 92.5, watch 2.1 s vs 1.3 s, reach 66 vs 21.5; shares/1k 0 vs 4.7, saves/1k 2.8 vs 4.7. Silent reels 7 to 8 Dec collapsed to reach 1 to 18 (skip 89 to 100). Skip gap under 15 points, so no queue rebuild; 10 to 16 Dec already all voiced with command and number hooks. Followers 2. | Voice triples reach but skip still about 90. Judge voiced-numhook on 16 Dec. |
+| 12 Dec | Takeover v2: demo_reel v6 with series chips, 10 reels rebuilt (13 to 16 Dec), Hinglish voice. 13 Dec b and c stay demo-hinglish as the comparison. | Judge v2 vs demo-hinglish vs old fast reels on skip, watch, reach, shares. |
 | 12 Dec | Reset: reach 50 to 6.5 per reel, followers 2. 3 a day kept (owner), new Real demo format, Hinglish voice, Audio API test. | (judge on skip rate and reach) |
 | 3 to 9 Dec (planned before the rebuild) | a = prompt-fix on career and study pain; b = "N prompts to save" lists plus 2 news (Google AI Plus deadline, AI in schools); c = new "One trick" 12 s reels (shorter test) | (fill from metrics) |

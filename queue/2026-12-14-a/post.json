@@ -3,6 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "Stop reading 50 job posts. Read one properly.\n\nPrompt to copy:\nHere is a job post: [paste]. Here is my resume: [paste]. List the top 5 skills this job wants and which ones my resume is missing. Then suggest one small project to cover the biggest gap.\n\nRemove your phone number and address before you paste your resume.\n\nSend this to a friend who is job hunting.\n\n#chatgpt #aitips #students #freshers #ai #seedhaai",
- "experiment": "voiced"
+ "experiment": "demo-v2",
+ "series": "PLACEMENTS WITH AI #1",
+ "caption": "Your resume vs the job post\n\nCopy this prompt:\nHere is a job post: <paste>. Here is my resume: <paste>. List the 5 skills it wants that my resume does not show, and rewrite 2 bullets to match.\n\nOnly add skills you actually have. Recruiters check.\n\nSave this. Send it to the friend applying to 50 jobs with one resume.\n\n#placements #resumetips #jobsearch #chatgpt #freshers #seedhaai"
 }

@@ -3,6 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "Stop writing a boring internship report.\n\nPrompt to copy:\nTurn my weekly internship notes into a report with: a 3 line summary, 3 projects with results, and what I learned. Keep all my numbers. Do not add anything I did not do. [paste notes]\n\nSend this to a friend finishing an internship.\n\n#chatgpt #aitips #students #freshers #ai #seedhaai",
- "experiment": "voiced"
+ "experiment": "demo-v2",
+ "series": "PLACEMENTS WITH AI #3",
+ "caption": "Internship report, 10 minutes\n\nCopy this prompt:\nTurn my weekly notes into an internship report: summary, 3 projects with results, skills learned, one challenge. Notes: <paste>\n\nKeep weekly notes from day 1. The report writes itself from them.\n\nSave this. Send it to your friend whose internship ends this month.\n\n#internship #placements #chatgpt #aiforstudents #freshers #seedhaai"
 }

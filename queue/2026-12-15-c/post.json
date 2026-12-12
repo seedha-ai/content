@@ -3,6 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "Stop sending robot emails.\n\nInstead of: Write a leave email.\nSay: Write a 3 line leave email to my manager. Polite, not formal. Reason: [reason] on [day].\n\nLength, tone and reason. That is all it needs.\n\nSend this to a friend who uses ChatGPT.\n\n#chatgpt #aitips #prompts #students #ai #seedhaai",
- "experiment": "voiced"
+ "experiment": "demo-v2",
+ "series": "PLACEMENTS WITH AI #2",
+ "caption": "Your email sounds robotic\n\nCopy this prompt:\nWrite a 3-line leave email to my manager. Polite, direct, no 'kindly'. I need <day> off for <reason>. My work is covered by <name>.\n\nShort and clear beats formal. Managers read emails on their phone.\n\nSave this. Send it to your friend who just started their first job.\n\n#officelife #emailtips #chatgpt #freshers #corporate #seedhaai"
 }

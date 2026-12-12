@@ -1,4 +1,4 @@
-"""Real demo reels (v5, 12 Dec reset).
+"""Real demo reels (v6: series chip + hook_size, 12 Dec takeover plan).
 
 Why: fast_reel text cards held ~93% skip. This format shows the real AI answer on screen from frame 0,
 then the weak prompt vs the strong prompt inside a phone-style chat, with Hinglish voice and live captions.
@@ -88,16 +88,30 @@ def build(spec):
     T3 = T2 + max(3.4, dur[2] + 0.4)
     D = T3 + max(1.6, dur[3] + 0.35)
     starts = [T0, T1, T2, T3]
-    fP, fA = BOLD(40), BOLD(56)
+    fP = BOLD(40)
+    # auto-fit: biggest reply font (56 down to 34) whose full answer fits under the prompt bubble
+    _d = ImageDraw.Draw(Image.new("RGB", (W, H)))
+    _ph = msg(_d, PY0 + 130, spec["good_prompt"], fP, True, maxh=300)
+    _room = PY1 - (PY0 + 130 + _ph + 26) - 30
+    for _s in range(56, 33, -2):
+        fA = BOLD(_s)
+        if lines_of(_d, spec["good_reply"], fA) * _s * 1.28 + 60 <= _room:
+            break
 
     def frame(t):
         im = Image.new("RGB", (W, H), INK); d = ImageDraw.Draw(im)
         d.rectangle([0, 0, W, 12], fill=HALDI)
-        d.text((W // 2, 120), "@seedha.ai", font=BOLD(36), fill=MUTE, anchor="mm")
+        if spec.get("series"):
+            d.text((W // 2, 62), "@seedha.ai", font=BOLD(32), fill=MUTE, anchor="mm")
+            fs = BOLD(40); tw = d.textlength(spec["series"], font=fs); pw = tw + 72
+            d.rounded_rectangle([W // 2 - pw / 2, 100, W // 2 + pw / 2, 164], 32, outline=HALDI, width=4)
+            d.text((W // 2, 132), spec["series"], font=fs, fill=HALDI, anchor="mm")
+        else:
+            d.text((W // 2, 120), "@seedha.ai", font=BOLD(36), fill=MUTE, anchor="mm")
         sec = 0 if t < T1 else 1 if t < T2 else 2 if t < T3 else 3
         st = starts[sec]; nxt = [T1, T2, T3, D][sec]
         if sec == 0:
-            top_text(d, spec["hook"], start=104)
+            top_text(d, spec["hook"], start=spec.get("hook_size", 104))
             bw = int((W - 280) * ease(t / 1.0)); d.rectangle([140, 612, 140 + bw, 622], fill=HALDI)
             phone(d)
             y = PY0 + 130

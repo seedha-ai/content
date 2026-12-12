@@ -3,6 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "5 words. Better AI answers.\n\nAdd these to the end of any prompt:\n1. step by step\n2. in a table\n3. for a beginner\n4. with an example\n5. one line each\n\nTry: Explain compound interest for a beginner, with an example, in a table.\n\nSend this to a friend who uses ChatGPT.\n\n#chatgpt #aiprompts #students #careers #ai #seedhaai",
- "experiment": "voiced-numhook"
+ "experiment": "demo-v2",
+ "series": "PROMPT UPGRADES #1",
+ "caption": "4 add-ons. Better answers.\n\nCopy this prompt:\nExplain <topic>, step by step, for a beginner, in a table, with one example.\n\nThese 4 add-ons work for any topic, not just coding.\n\nSave this. Send it to your coding friend stuck on recursion.\n\n#coding #programming #chatgpt #aiforstudents #promptengineering #seedhaai"
 }
