@@ -3,6 +3,6 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "4 prompts for your first week at work.\n\n1. Explain these 10 office words I keep hearing: [list].\n2. Turn my manager's notes into a to do list with deadlines: [paste].\n3. Write a short, polite reply to this email: [paste].\n4. I just joined as a [role]. Plan my first 30 days: what to learn, who to meet, one small win.\n\nNever paste company secrets or customer data into a public AI tool.\n\nSend this to a friend who just got placed.\n\n#chatgpt #aiprompts #students #careers #ai #seedhaai",
- "experiment": "voiced-numhook"
+ "experiment": "demo-hinglish",
+ "caption": "Resume pe 'Responsible for' likha hai? Recruiter skip kar dega.\n\nCopy this prompt:\nRewrite this as 1 resume bullet with numbers: '<your line>'. Facts: <what you did, real numbers>.\n\nAI cannot invent your numbers. Give it the real ones and it writes the bullet recruiters actually read.\n\nSave this. Send it to the friend whose placements are coming.\n\n#chatgpt #aiforstudents #resumetips #placements #aitools #seedhaai"
 }

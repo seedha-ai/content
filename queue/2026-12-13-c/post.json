@@ -3,6 +3,6 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "Paste the source first.\n\nInstead of: What is in unit 3 of my syllabus?\nSay: Here is my unit 3 syllabus: [paste]. Make 10 flashcards only from this text.\n\nAI does not know your syllabus. Give it the text and it stops guessing.\n\nSend this to a friend who uses ChatGPT.\n\n#chatgpt #aitips #prompts #students #ai #seedhaai",
- "experiment": "voiced"
+ "experiment": "demo-hinglish",
+ "caption": "Exam 5 din mein, syllabus bahut bada? Ye prompt use karo.\n\nCopy this prompt:\nExam in <N> days. Syllabus: <paste>. Past papers: <paste>. Make a day-wise plan, <hours> hours a day, most-marks topics first, last day for revision.\n\nPaste the real syllabus and past papers. That is what makes the plan useful.\n\nSave this. Send it to your study group.\n\n#chatgpt #aiforstudents #examtips #studyplan #aitools #seedhaai"
 }

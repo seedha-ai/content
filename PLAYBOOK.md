@@ -89,6 +89,8 @@ Decisions:
 5. Daily report tracks growth only (followers, reach, skip, shares) and the one change made; posting status only when something failed.
 6. Every commit is authored seedha-bot. Never commit with a personal name or email.
 7. Daily loop (every evening): read metrics, check competitors and news, change the next day's 3 reels when the data says so, push, report growth. Load the relevant skills from the skills repo for every run.
+8. Account Status checked by owner 12 Dec: "Limits to your reach" green, no penalty. 30-day dashboard: 3,040 views, 2,671 viewers, 99% non-followers, 0 profile visits. Instagram does show us to strangers; the content gives them no reason to care or tap the profile. Fix the content, and give a reason to follow (series, part 2, a clear promise).
+9. Format tool for the Real demo: tools/demo_reel.py (spec: hook, bad_prompt, bad_reply, bad_stamp, good_prompt, good_reply with \n line breaks, cta, caps[4] Roman Hinglish captions, voice). Hinglish voice: Kokoro voice hf_alpha, lang "hi", Devanagari text in voice/jobs.json; captions in Roman Hinglish. First two: 13 Dec 7 PM (resume bullet) and 9:30 PM (exam plan), tag "demo-hinglish".
 Blocking checks for the owner: Account Status (recommendation eligibility), and a first push from anonymous accounts.
 
 ## Experiment log
