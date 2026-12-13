@@ -1,0 +1,9 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "experiment": "demo-v3-ring",
+ "series": "COLLEGE WITH AI #6",
+ "caption": "68% attendance? Fix it.\n\nCopy this prompt:\nI attended <x> of <y> classes. How many classes in a row must I attend to reach 75%? Show the steps.\n\n34 of 50 is 68%. Attend the next 14 and you are at 48 of 64, exactly 75%. Check your own college rule.\n\nSave this. Send it to the friend who bunks the most.\n\n#attendance #collegelife #chatgpt #aiforstudents #engineering #seedhaai"
+}

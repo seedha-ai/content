@@ -1,0 +1,28 @@
+{
+ "series": "EXAMS WITH AI #1",
+ "hook": "1 chapter. 100 minutes.",
+ "bad_prompt": "help me study this chapter",
+ "bad_reply": "Sure! Read it carefully, make notes and revise regularly.",
+ "bad_stamp": "Vague.",
+ "good_prompt": "Split this chapter into 4 parts of 25 minutes. Each part: 3 key points, 2 quick questions. Chapter: [paste]",
+ "good_reply": "Part 1: Basics, 25 min\nPart 2: Core ideas, 25 min\nPart 3: Examples, 25 min\nPart 4: Quiz yourself, 25 min",
+ "circle": 3,
+ "cta": "Save karo. Study partner ko bhejo.",
+ "caps": [
+  "Ek chapter, sirf 100 minute",
+  "Log likhte hain: help me study. Jawab: notes banao",
+  "Ye likho: 4 parts, 25-25 minute, points aur sawaal",
+  "Save karo, study partner ko bhejo"
+ ],
+ "hook_size": 124,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v4-2026-12-14-b",
+  "durations": [
+   1.792,
+   3.691,
+   4.651,
+   2.816
+  ]
+ }
+}

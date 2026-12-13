@@ -1,0 +1,28 @@
+{
+ "series": "EXAMS WITH AI #11",
+ "hook": "New semester? 1 page.",
+ "bad_prompt": "how to plan my semester?",
+ "bad_reply": "Make a timetable and study every day.",
+ "bad_stamp": "Useless.",
+ "good_prompt": "Here is my syllabus: [paste]. Exams in 15 weeks. Make a week-wise plan with 2 revision weeks.",
+ "good_reply": "Weeks 1 to 5: units 1 and 2\nWeeks 6 to 10: units 3 and 4\nWeeks 11 to 13: unit 5\nWeeks 14, 15: revision only",
+ "circle": 3,
+ "cta": "Save karo. Class group mein bhejo.",
+ "caps": [
+  "Naya semester? Poora plan ek page pe",
+  "Log poochte hain: plan kaise karun? Jawab: timetable banao",
+  "Ye likho: syllabus paste, 15 hafte, 2 revision ke",
+  "Save karo, class group mein bhejo"
+ ],
+ "hook_size": 124,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v2-2026-12-29-c",
+  "durations": [
+   2.496,
+   3.861,
+   4.331,
+   2.261
+  ]
+ }
+}

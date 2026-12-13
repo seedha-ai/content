@@ -65,6 +65,16 @@ def lines_of(d, text, font):
     return sum(len(wrap(d, p, font, PX1 - PX0 - 140 - 60)) or 1 for p in text.split("\n"))
 
 
+def circle_line(d, y, text, font, i):
+    """ring around paragraph i of the reply bubble drawn at y."""
+    paras = text.split("\n"); wmax = PX1 - PX0 - 200
+    rows = [wrap(d, p, font, wmax) or [" "] for p in paras]
+    top = y + 30 + sum(len(r) for r in rows[:i]) * font.size * 1.28
+    bot = top + len(rows[i]) * font.size * 1.28
+    right = PX0 + 78 + max(d.textlength(l, font=font) for l in rows[i])
+    d.rounded_rectangle([PX0 + 52, top - 8, min(PX1 - 14, right + 28), bot + 2], 36, outline=RED, width=10)
+
+
 def caption(d, text, frac):
     """karaoke caption in the band under the phone."""
     if not text: return
@@ -117,6 +127,8 @@ def build(spec):
             y = PY0 + 130
             y += msg(d, y, spec["good_prompt"], fP, True, maxh=300) + 26
             msg(d, y, spec["good_reply"], fA, False, maxh=PY1 - y - 30, accent=True)
+            if spec.get("circle") is not None:  # red ring on the payoff line
+                circle_line(d, y, spec["good_reply"], fA, spec["circle"])
             d.rounded_rectangle([PX1 - 230, PY0 + 22, PX1 - 30, PY0 + 74], 26, fill=GREEN)
             d.text((PX1 - 130, PY0 + 48), "RESULT", font=BOLD(32), fill=CHALK, anchor="mm")
         elif sec == 1:

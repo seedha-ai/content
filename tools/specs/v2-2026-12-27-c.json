@@ -1,0 +1,28 @@
+{
+ "series": "EXAMS WITH AI #10",
+ "hook": "10 marks? Structure it.",
+ "bad_prompt": "explain normalization",
+ "bad_reply": "Normalization is the process of organizing data in a database...",
+ "bad_stamp": "Wall of text.",
+ "good_prompt": "Write a 10-mark exam answer on [topic]: definition, 4 points, 1 example, 1-line conclusion.",
+ "good_reply": "Definition: 2 lines\n4 points with headings\n1 example or diagram\nConclusion: 1 line",
+ "circle": 2,
+ "cta": "Save karo. Exam group mein bhejo.",
+ "caps": [
+  "10 mark ka answer? Aise likho",
+  "Log likhte hain: explain. Milta hai lamba paragraph",
+  "Ye likho: definition, 4 points, example, conclusion",
+  "Save karo, exam group mein bhejo"
+ ],
+ "hook_size": 124,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v2-2026-12-27-c",
+  "durations": [
+   2.304,
+   4.523,
+   4.373,
+   2.411
+  ]
+ }
+}

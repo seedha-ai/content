@@ -1,0 +1,28 @@
+{
+ "series": "MONEY WITH AI #8",
+ "hook": "Scholarship? Miss nothing.",
+ "bad_prompt": "how to get a scholarship?",
+ "bad_reply": "Search online and apply before the deadline.",
+ "bad_stamp": "No help.",
+ "good_prompt": "Here is the scholarship notice: [paste]. List last date, eligibility, documents and steps.",
+ "good_reply": "Last date: [from notice]\nEligible: marks and income rule\nDocuments: full list\nSteps: apply, upload, verify",
+ "circle": 0,
+ "cta": "Save karo. Scholarship wale dost ko bhejo.",
+ "caps": [
+  "Scholarship form? Kuch miss mat karo",
+  "Log poochte hain: scholarship kaise milegi? Jawab: search karo",
+  "Ye likho: notice paste, date aur documents ki list",
+  "Save karo, us dost ko bhejo"
+ ],
+ "hook_size": 124,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v2-2026-12-29-a",
+  "durations": [
+   2.517,
+   3.819,
+   4.565,
+   2.155
+  ]
+ }
+}

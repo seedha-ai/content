@@ -1,0 +1,28 @@
+{
+ "series": "MONEY WITH AI #7",
+ "hook": "Used phone? Check first.",
+ "bad_prompt": "should I buy a used phone?",
+ "bad_reply": "It depends on your budget and needs. Check the condition.",
+ "bad_stamp": "Useless.",
+ "good_prompt": "I am buying a used [model] for Rs [price]. Give me a 4-point check to do before paying.",
+ "good_reply": "1. IMEI: match the box\n2. Battery health in settings\n3. Old accounts signed out\n4. Bill, then pay in person",
+ "circle": 0,
+ "cta": "Save karo. Phone lene wale dost ko bhejo.",
+ "caps": [
+  "Used phone le rahe ho? Pehle ye check karo",
+  "Log poochte hain: should I buy? Jawab: depends",
+  "Ye likho: model, price, aur 4 checks maango",
+  "Save karo, phone lene wale dost ko bhejo"
+ ],
+ "hook_size": 124,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v2-2026-12-27-a",
+  "durations": [
+   2.709,
+   2.816,
+   3.989,
+   2.923
+  ]
+ }
+}

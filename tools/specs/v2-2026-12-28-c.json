@@ -1,0 +1,28 @@
+{
+ "series": "PROMPT UPGRADES #6",
+ "hook": "Ask for 3. Pick 1.",
+ "bad_prompt": "give me a caption for our fest",
+ "bad_reply": "Join us for an amazing and unforgettable fest experience!",
+ "bad_stamp": "Same as all.",
+ "good_prompt": "Give me 3 captions for our college fest: 1 funny, 1 short, 1 in Hinglish.",
+ "good_reply": "Funny: Proxy not allowed.\nShort: One night. All of us.\nHinglish: Is baar miss mat karna.\nPick 1, then ask to improve it",
+ "circle": 0,
+ "cta": "Save karo. Fest team ko bhejo.",
+ "caps": [
+  "Ek jawab mat lo, teen maango",
+  "Log likhte hain: caption do. Wahi ghisi line",
+  "Ye likho: 3 caption, funny, short, Hinglish",
+  "Save karo, fest team ko bhejo"
+ ],
+ "hook_size": 124,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v2-2026-12-28-c",
+  "durations": [
+   2.027,
+   3.221,
+   3.883,
+   2.261
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "series": "PLACEMENTS WITH AI #1",
+ "hook": "5 skills missing?",
+ "bad_prompt": "is my resume good?",
+ "bad_reply": "Your resume looks good! Add more skills and keep it short.",
+ "bad_stamp": "Useless.",
+ "good_prompt": "Job post: [paste]. My resume: [paste]. List 5 skills it wants that I do not show. Rewrite 2 bullets.",
+ "good_reply": "Missing: SQL, Excel, Git\nPower BI, A/B testing\nBullet 1: Built [report] in Excel\nBullet 2: Cleaned [data] in Python",
+ "circle": 0,
+ "cta": "Save karo. Placement wale dost ko bhejo.",
+ "caps": [
+  "Job post ki 5 skills, resume mein hain hi nahi?",
+  "Log poochte hain: is my resume good? Jawab: looks good",
+  "Ye likho: job post aur resume, dono paste. Missing skills dikhengi",
+  "Save karo, placement wale dost ko bhejo"
+ ],
+ "hook_size": 124,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v4-2026-12-14-a",
+  "durations": [
+   3.029,
+   3.477,
+   4.821,
+   2.816
+  ]
+ }
+}

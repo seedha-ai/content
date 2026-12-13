@@ -3,7 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "experiment": "demo-v2",
+ "experiment": "demo-v3-ring",
  "series": "EXAMS WITH AI #1",
- "caption": "1 chapter. 4 x 25 minutes.\n\nCopy this prompt:\nSplit this chapter into 4 parts of 25 minutes each. For each part: 3 key points and 2 quick questions. Chapter: <paste>\n\nAnswer the questions without looking. That is where it sticks.\n\nSave this. Send it to your study partner before the next test.\n\n#studytips #examprep #chatgpt #aiforstudents #pomodoro #seedhaai"
+ "caption": "1 chapter. 100 minutes.\n\nCopy this prompt:\nSplit this chapter into 4 parts of 25 minutes each. For each part: 3 key points and 2 quick questions. Chapter: <paste>\n\nAnswer the questions without looking. That is where it sticks.\n\nSave this. Send it to your study partner before the next test.\n\n#studytips #examprep #chatgpt #aiforstudents #pomodoro #seedhaai"
 }

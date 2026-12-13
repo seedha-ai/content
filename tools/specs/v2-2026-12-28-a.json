@@ -1,0 +1,28 @@
+{
+ "series": "COLLEGE WITH AI #6",
+ "hook": "68% attendance? Fix it.",
+ "bad_prompt": "how to increase attendance?",
+ "bad_reply": "Attend classes regularly and avoid taking leaves.",
+ "bad_stamp": "Obviously.",
+ "good_prompt": "I attended 34 of 50 classes. How many in a row must I attend to reach 75%? Show the steps.",
+ "good_reply": "Now: 34 of 50 = 68%\nAttend next 14 in a row\nThen: 48 of 64 = 75%\nMiss 1 and 14 grows",
+ "circle": 1,
+ "cta": "Save karo. Bunk wale dost ko bhejo.",
+ "caps": [
+  "68 percent attendance? Ab kya?",
+  "Log poochte hain: kaise badhaun? Jawab: class jao",
+  "Ye likho: 34 of 50, 75 tak kitni class? Jawab, 14",
+  "Save karo, bunk wale dost ko bhejo"
+ ],
+ "hook_size": 100,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v2-2026-12-28-a",
+  "durations": [
+   2.304,
+   3.115,
+   5.397,
+   2.667
+  ]
+ }
+}

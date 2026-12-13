@@ -3,7 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "experiment": "demo-v2",
+ "experiment": "demo-v3-ring",
  "series": "PLACEMENTS WITH AI #1",
- "caption": "Your resume vs the job post\n\nCopy this prompt:\nHere is a job post: <paste>. Here is my resume: <paste>. List the 5 skills it wants that my resume does not show, and rewrite 2 bullets to match.\n\nOnly add skills you actually have. Recruiters check.\n\nSave this. Send it to the friend applying to 50 jobs with one resume.\n\n#placements #resumetips #jobsearch #chatgpt #freshers #seedhaai"
+ "caption": "5 skills missing?\n\nCopy this prompt:\nHere is a job post: <paste>. Here is my resume: <paste>. List the 5 skills it wants that my resume does not show, and rewrite 2 bullets to match.\n\nOnly add skills you actually have. Recruiters check.\n\nSave this. Send it to the friend applying to 50 jobs with one resume.\n\n#placements #resumetips #jobsearch #chatgpt #freshers #seedhaai"
 }

@@ -1,0 +1,9 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "experiment": "demo-v3-ring",
+ "series": "EXAMS WITH AI #10",
+ "caption": "10 marks? Structure it.\n\nCopy this prompt:\nWrite a 10-mark exam answer on <topic> from <subject>: definition, 4 points with headings, 1 example, 1-line conclusion.\n\nCheck it against your textbook before you learn it.\n\nSave this. Send it to your exam group.\n\n#examtips #studytips #chatgpt #aiforstudents #engineering #seedhaai"
+}

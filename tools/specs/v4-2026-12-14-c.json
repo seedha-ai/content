@@ -1,0 +1,28 @@
+{
+ "series": "EXAMS WITH AI #2",
+ "hook": "Check AI maths. Always.",
+ "bad_prompt": "what is 18% GST on Rs 2,450?",
+ "bad_reply": "The GST is Rs 441.",
+ "bad_stamp": "No proof.",
+ "good_prompt": "Solve step by step: 18% GST on Rs 2,450. Then check your answer a second way.",
+ "good_reply": "18% of 2,450 = Rs 441\nTotal = Rs 2,891\nCheck: 10% 245 + 8% 196\n= 441. Correct",
+ "circle": 2,
+ "cta": "Save karo. Commerce wale dost ko bhejo.",
+ "caps": [
+  "AI ki maths pe bharosa? Pehle check karo",
+  "Log seedha poochte hain. Jawab aata hai, bina steps ke",
+  "Ye likho: step by step, aur doosre tareeke se check",
+  "Save karo, commerce wale dost ko bhejo"
+ ],
+ "hook_size": 124,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v4-2026-12-14-c",
+  "durations": [
+   3.008,
+   3.392,
+   3.819,
+   2.731
+  ]
+ }
+}
