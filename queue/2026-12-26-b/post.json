@@ -3,6 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "Say who it is for.\n\nCopy this prompt:\nExplain <topic> to a <who> using <familiar example>. 4 short lines.\n\nPrices are an example. Swap in any topic and any reader.\n\nSave this. Send it to your commerce friend.\n\n#promptengineering #economics #chatgpt #aiforstudents #studytips #seedhaai",
- "experiment": "demo-v2"
+ "caption": "1 project. 1 LinkedIn post.\n\nCopy this prompt:\nWrite a 4 line LinkedIn post. Project: <what you built>. Problem it solves: <problem>. 1 number: <result>. 1 lesson: <lesson>. No 'thrilled', no emojis.\n\nThe post on screen is an example. Use your real numbers, or leave the number out.\n\nSave this. Send this to your final year project group.\n\n#linkedin #finalyearproject #placements #aiforstudents #chatgpt #seedhaai",
+ "experiment": "demo-v2",
+ "series": "PROMPT UPGRADES #5"
 }

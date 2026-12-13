@@ -41,6 +41,7 @@ Similar pages to track weekly (fill in and keep updated: handle, followers, what
 - @tech.nerdd (233K; added 6 Dec): "AI, Tech, Simplified." Cinematic 3D product shots (11.9M to 18.4M), face plus ChatGPT logo (1.2M).
 - @decodewithavyay (213K), @youcantoo.ai: to review next.
 - 12 Dec check: @aiwithbhushan pinned number signs still lead (3.5 lakh 3.4M); non-pinned how-to signs 2K to 25K. @toolslab.ai Original vs A.I split screen 1.2M, while its free-tools list got 1.4K.
+- 13 Dec check (reels tab, last ~10 each): @aiwithbhushan new non-pinned 4K to 66K (one 5.4M). @toolslab.ai AI remakes of cricketers/cartoons 1.4K to 7K. @techyrohit.ai (122K) face + 1 word 18K to 61K. @decodewithavyay (210K) face + career resource lists (recruitment agencies, remote job sites, free AWS) + "Comment JOB" keyword CTA, 27K to 363K, steadiest of all. @arvind.techies (352K) 54K to 160K. @youcantoo.ai (120K, added) CapCut/AI edit tutorials 4K to 18K, pinned 2M to 5.7M. @tech.nerdd (251K) 17K to 239K. Volume about 1 a day or less for every page; we post 3. Patterns we do not use: career resource lists with a comment keyword, a face or real object at frame 0, 3 pinned best reels.
 - Common first 3 s (6 Dec): a person or a real visual, a 2 to 4 word giant claim, voice from frame 0. Ours: text only. Source for follower counts: Scrumball ranking Dec 2026 and the profiles.
 
 ## Root cause found (27 Nov 2026)
@@ -110,6 +111,7 @@ Blocking checks for the owner: Account Status (recommendation eligibility), and 
 ## Experiment log
 | Week | Change | Result |
 |---|---|---|
+| 13 Dec (Sunday review, week 6 to 12 Dec) | All 21 were old fast_reel. Followers 1 to 2. Median reach 5.5 (prev week 51), skip 95.9 (93.2), watch 1.26 s (1.47), shares 0 (2), saves 3 (4). Silent 6 to 9 Dec n12: reach 5, skip 89.9, watch 1.45 s. Voiced English 10 to 12 Dec n8: reach 7, skip 100, watch 0.9 s. numhook n3: reach 6, skip 100 (fail). Best: 11 Dec "1 research paper. 10 minutes. 4 prompts." (61 reach, 2 saves), 6 Dec "5 prompts for coding interviews" (62, 1 save), 8 Dec aptitude (105 reach, skip 98). Worst: 9 Dec a (1), 9 Dec c (2), 12 Dec b (2). | Replaced 5 queued v2 reels that repeated a topic from the last 3 weeks or used a scenario hook: 16 Dec c board photo to notes, 17 Dec c OSI mnemonic, 18 Dec b explain any code, 21 Dec a Rs 2,000 meal plan, 26 Dec b project to LinkedIn post (voice v3-*, same series chips). Judge v2 on 16 Dec after 6+ reels: if median skip is still over 90, switch frame 0 to split-screen before/after. Next test: career resource / deadline reel. |
 | 16 to 18 Nov | Mixed reel, carousel and static | Feed posts reached 0. Reel reached 57. |
 | 19 to 20 Nov | All reels: prompt-fix at noon, slide reels at 7 PM | Prompt-fix reels reached 26 to 57; slide reels 9 to 13; static reels 9. 0 shares, 0 follows. Prompt-fix wins. |
 | 16 to 21 Nov (full week) | Reels only from 19 Nov | Best: "5 prompts to save" slide list 84 reach, 1 save; prompt-fix 47 to 57; jobs stat 45. Worst: research news 9, tool explainer 14. 0 followers, 0 shares. Topic beats format: copyable lists, career pain, hard numbers win. |

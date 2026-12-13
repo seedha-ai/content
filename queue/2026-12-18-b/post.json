@@ -3,7 +3,7 @@
  "files": [
   "reel.mp4"
  ],
+ "caption": "Any code. Explained in 60 seconds.\n\nCopy this prompt:\nI'm in <year> year. Explain this code line by line in simple words. Then name the 1 line I must understand: <paste code>\n\nThen close the chat and explain it back in your own words. If you can't, ask again.\n\nSave this. Send this to the friend who copies code they can't explain in the viva.\n\n#coding #programming #btech #aiforstudents #chatgpt #seedhaai",
  "experiment": "demo-v2",
- "series": "PROMPT UPGRADES #2",
- "caption": "1 answer? Ask for 3.\n\nCopy this prompt:\nGive me 3 <things> for <task>: one formal, one short, one bold. Then pick one and say why.\n\nWorks for captions, headlines, project names, anything with one right answer missing.\n\nSave this. Send it to the friend sending 20 applications this week.\n\n#promptengineering #chatgpt #internship #jobsearch #aiforstudents #seedhaai"
+ "series": "PROMPT UPGRADES #2"
 }

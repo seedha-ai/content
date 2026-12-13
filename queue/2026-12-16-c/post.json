@@ -3,7 +3,7 @@
  "files": [
   "reel.mp4"
  ],
+ "caption": "Blurry board photo. Clean notes.\n\nCopy this prompt:\nBoard photo attached. Type it as clean notes: headings, formulas, 1 line per point. Mark unreadable parts with [?].\n\nWorks in ChatGPT, Gemini and Claude: attach the photo, then paste the prompt. Check every formula against your textbook. Fix the [?] parts with a classmate.\n\nSave this. Send this to the friend who photographs every board and never reads it.\n\n#engineering #notes #studytips #aiforstudents #chatgpt #seedhaai",
  "experiment": "demo-v2",
- "series": "EXAMS WITH AI #3",
- "caption": "Exam in 3 days? Do this.\n\nCopy this prompt:\nMy <subject> exam is in <N> days. I study <hours> hours a day. Syllabus: <paste>. Make a day-wise plan, high-weightage topics first, with a revision slot.\n\nPaste your real syllabus and past papers so it knows what carries marks.\n\nSave this. Send it to your class group the night before.\n\n#examprep #dbms #studytips #chatgpt #engineering #seedhaai"
+ "series": "EXAMS WITH AI #3"
 }

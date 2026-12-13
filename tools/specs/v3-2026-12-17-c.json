@@ -1,0 +1,27 @@
+{
+ "series": "EXAMS WITH AI #4",
+ "hook": "7 layers. 1 silly sentence.",
+ "bad_prompt": "how to remember OSI layers",
+ "bad_reply": "Try regular revision, flashcards and writing them again and again.",
+ "bad_stamp": "Generic.",
+ "good_prompt": "Make a funny Hinglish mnemonic for the 7 OSI layers, in order. Then quiz me on 1 layer.",
+ "good_reply": "P D N T S P A\nPapa Do Not Take Samosa,\nPakode Aayenge\nQuiz: 4th layer? (Transport)",
+ "cta": "Save karo. Exam buddy ko bhejo.",
+ "caps": [
+  "7 layers, ek funny line",
+  "Log poochte hain: kaise yaad karun?",
+  "Ye likho: funny Hinglish mnemonic, phir quiz",
+  "Save karo, exam buddy ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v3-2026-12-17-c",
+  "durations": [
+   2.133,
+   3.541,
+   3.413,
+   2.731
+  ]
+ }
+}

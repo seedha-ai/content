@@ -3,7 +3,7 @@
  "files": [
   "reel.mp4"
  ],
+ "caption": "7 OSI layers. 1 silly sentence.\n\nCopy this prompt:\nMake a funny Hinglish mnemonic for these, in order: <paste your list>. Then quiz me on 1 item.\n\nExample: Physical, Data link, Network, Transport, Session, Presentation, Application = Papa Do Not Take Samosa, Pakode Aayenge. The sillier the line, the longer it sticks.\n\nSave this. Send this to your exam buddy before the networks paper.\n\n#computernetworks #examprep #studytips #aiforstudents #chatgpt #seedhaai",
  "experiment": "demo-v2",
- "series": "EXAMS WITH AI #4",
- "caption": "Viva tomorrow? Practise tonight.\n\nCopy this prompt:\nAct as my viva examiner for <subject>. Ask me 10 questions one at a time, easy to hard. After each answer, tell me what I missed.\n\nAnswer out loud before you type. It is the closest thing to the real viva.\n\nSave this. Send it to your lab partner the night before the viva.\n\n#viva #engineering #examprep #chatgpt #aiforstudents #seedhaai"
+ "series": "EXAMS WITH AI #4"
 }

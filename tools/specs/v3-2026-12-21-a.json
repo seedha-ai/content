@@ -1,0 +1,27 @@
+{
+ "series": "PROMPT UPGRADES #3",
+ "hook": "Rs 2,000. 7 days of meals.",
+ "bad_prompt": "cheap meal plan",
+ "bad_reply": "Breakfast: avocado toast. Lunch: quinoa salad. Dinner: grilled salmon...",
+ "bad_stamp": "Not your budget.",
+ "good_prompt": "Hostel, 1 induction cooktop, Rs 2,000 for 7 days, veg, 15 min per meal. Give a meal plan and 1 shopping list.",
+ "good_reply": "Mon: poha, dal rice, khichdi\nTue: upma, rajma rice, roti sabzi\nList: rice, atta, dal, poha, veggies\nEstimate: about Rs 1,850",
+ "cta": "Save karo. Roommate ko bhejo.",
+ "caps": [
+  "2000 rupaye, 7 din ka khana",
+  "Log likhte hain: cheap meal plan",
+  "Ye likho: budget, cooktop, din, time. Limits do.",
+  "Save karo, roommate ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v3-2026-12-21-a",
+  "durations": [
+   2.432,
+   3.605,
+   3.904,
+   2.411
+  ]
+ }
+}

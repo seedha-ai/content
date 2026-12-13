@@ -1,0 +1,27 @@
+{
+ "series": "PROMPT UPGRADES #2",
+ "hook": "Any code. Explained in 60s.",
+ "bad_prompt": "explain this code",
+ "bad_reply": "This code defines a function that performs various operations on the given data...",
+ "bad_stamp": "Useless.",
+ "good_prompt": "I'm in 2nd year. Explain this code line by line in simple words. Then name the 1 line I must understand: [paste]",
+ "good_reply": "Line 1: opens the file\nLines 2-4: loop counts each word\nLine 5: prints the top 3\nKey line: counts[w] += 1",
+ "cta": "Save karo. Coding dost ko bhejo.",
+ "caps": [
+  "Koi bhi code, 60 second mein samjho",
+  "Log likhte hain: explain this code",
+  "Ye likho: apna level, line by line, ek key line",
+  "Save karo, coding dost ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v3-2026-12-18-b",
+  "durations": [
+   2.475,
+   3.243,
+   4.117,
+   2.773
+  ]
+ }
+}

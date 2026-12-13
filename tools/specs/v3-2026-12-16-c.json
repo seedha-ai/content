@@ -1,0 +1,27 @@
+{
+ "series": "EXAMS WITH AI #3",
+ "hook": "Blurry board photo. Clean notes.",
+ "bad_prompt": "make notes",
+ "bad_reply": "Here are some general notes on the topic. Fourier series is an important concept...",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "Board photo attached. Type it as clean notes: headings, formulas, 1 line per point. Mark unreadable parts [?].",
+ "good_reply": "Unit 3: Fourier series\nf(x) = a0/2 + sum of (an cos nx + bn sin nx)\nan, bn: integrals over -pi to pi\n[?] Example 2 unclear, ask in class",
+ "cta": "Save karo. Class group mein bhejo.",
+ "caps": [
+  "Board ki blurry photo? Clean notes banao",
+  "Log sirf likhte hain: make notes",
+  "Ye likho: headings, formulas, unclear part pe [?]",
+  "Save karo, class group mein bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v3-2026-12-16-c",
+  "durations": [
+   2.709,
+   2.923,
+   5.077,
+   2.261
+  ]
+ }
+}

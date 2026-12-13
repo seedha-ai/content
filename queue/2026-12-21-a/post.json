@@ -3,6 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "Make AI ask you first.\n\nCopy this prompt:\nI want <thing>. Before answering, ask me 5 questions, one at a time.\n\nThis one line works for plans, resumes and project ideas.\n\nSave this. Send it to the friend who says AI gives boring answers.\n\n#promptengineering #chatgpt #studyroutine #aiforstudents #aitools #seedhaai",
- "experiment": "demo-v2"
+ "caption": "Rs 2,000. 7 days of meals.\n\nCopy this prompt:\nI live in a <hostel/PG>, I have <1 induction cooktop>. Budget Rs <2,000> for 7 days, <veg>, max <15> minutes per meal. Give a 7 day meal plan and 1 shopping list with estimated cost.\n\nThe upgrade: give AI your limits (budget, tools, time, diet). Prices in the reply are estimates. Check them at your local shop.\n\nSave this. Send this to your roommate who lives on Maggi.\n\n#hostellife #budgetmeals #studentlife #aiforstudents #chatgpt #seedhaai",
+ "experiment": "demo-v2",
+ "series": "PROMPT UPGRADES #3"
 }
