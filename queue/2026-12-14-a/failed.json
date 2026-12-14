@@ -1,4 +1,4 @@
 {
- "attempts": 1,
- "error": "API error 500 on POST 17841480311440495/media: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"A8deq0_B_7fw8PJTP5u8tvB\"}}"
+ "attempts": 2,
+ "error": "API error 500 on POST 17841480311440495/media: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AUxBc0q3uWlR5TFT7lUMY47\"}}"
 }
