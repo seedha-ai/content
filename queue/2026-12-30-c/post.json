@@ -1,0 +1,9 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "experiment": "demo-v4-deadline",
+ "series": "EXAMS WITH AI #12",
+ "caption": "Viva tomorrow? Practise tonight.\n\nCopy this prompt:\nAct as my viva examiner for <experiment>. Ask 1 question at a time. Correct me, then ask a harder one.\n\nSay your answers out loud. That is the part the viva tests.\n\nSave this. Send it to your lab partner.\n\n#viva #examprep #engineering #chatgpt #studytips #seedhaai"
+}

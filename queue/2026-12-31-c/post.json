@@ -1,0 +1,9 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "experiment": "demo-v4-deadline",
+ "series": "PROMPT UPGRADES #7",
+ "caption": "Your plan has holes.\n\nCopy this prompt:\nHere is my plan: <paste>. List 3 ways it could fail, the most likely first, and 1 fix for each.\n\nWorks for study plans, projects and event plans.\n\nSave this. Send it to the friend with a new plan every Monday.\n\n#promptengineering #chatgpttips #studyplan #aiforstudents #productivity #seedhaai"
+}

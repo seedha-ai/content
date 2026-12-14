@@ -3,7 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "experiment": "demo-v2",
+ "experiment": "demo-v4-deadline",
  "series": "COLLEGE WITH AI #1",
- "caption": "Group project. Zero chaos.\n\nCopy this prompt:\nWe are <N> people. Project: <topic>, due in <days> days. Split the work by role, give each person 3 tasks with dates, and add 2 check-in days.\n\nPaste the plan in the group chat. Nobody can say they did not know.\n\nSave this. Send it to your project group right now.\n\n#collegelife #groupproject #chatgpt #aiforstudents #productivity #seedhaai"
+ "caption": "Project due in 10 days?\n\nCopy this prompt:\n4 people, project due in 10 days. Give each a role, dated tasks and 2 check-ins. Topic: <paste>\n\nPut the plan in the group chat so everyone sees their dates.\n\nSave this. Send it to the teammate who says 'bata dena kya karna hai'.\n\n#collegelife #groupproject #chatgpt #aiforstudents #productivity #seedhaai"
 }

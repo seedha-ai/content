@@ -1,0 +1,9 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "experiment": "demo-v4-deadline",
+ "series": "COLLEGE WITH AI #7",
+ "caption": "Free IIT courses. Open now.\n\nCopy this prompt:\nI am in <year, branch>. Goal: <job>. Suggest 3 NPTEL courses for Jan 2027, with why and hours per week.\n\nLearning on NPTEL is free. The proctored certificate exam is optional and costs Rs 1,000. 8 week courses starting 17 Jan 2027 list 25 Jan as the last enrolment date. Check your course page, and check that AI's course names really exist.\nSource: https://onlinecourses.nptel.ac.in and https://nptel.ac.in\n\nSave this. Send it to your class group.\n\n#nptel #swayam #freecourses #engineeringstudents #aiforstudents #seedhaai"
+}

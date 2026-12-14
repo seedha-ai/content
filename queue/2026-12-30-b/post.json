@@ -1,0 +1,9 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "experiment": "demo-v4-deadline",
+ "series": "PLACEMENTS WITH AI #13",
+ "caption": "Any questions for us?\n\nCopy this prompt:\nI have an interview for <role> at <company>. Job post: <paste>. Give 3 smart questions to ask them.\n\nRead the company website first so your questions do not repeat what is written there.\n\nSave this. Send it to the friend with an interview this week.\n\n#interviewtips #placements #freshers #chatgpt #jobsearch #seedhaai"
+}
