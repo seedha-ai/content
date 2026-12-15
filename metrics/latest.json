@@ -1,13 +1,79 @@
 {
- "at_ist": "2026-12-14 20:31",
+ "at_ist": "2026-12-15 20:33",
  "account": {
   "id": "17841480311440495",
   "followers_count": 2,
   "follows_count": 5,
-  "media_count": 73,
+  "media_count": 76,
   "username": "seedha.ai"
  },
  "posts": [
+  {
+   "id": "18224536867351912",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg-CDdMqnyr/",
+   "timestamp": "2026-12-15T13:30:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "17 days to 2027.",
+   "insights": {
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0,
+    "ig_reels_video_view_total_time": 0,
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18083314064746352",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg9VaLvAICb/",
+   "timestamp": "2026-12-15T07:00:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "Project due in 10 days?",
+   "insights": {
+    "ig_reels_avg_watch_time": 2317,
+    "reels_skip_rate": 82.1,
+    "ig_reels_video_view_total_time": 62573,
+    "reach": 21,
+    "views": 31,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17958362868302363",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dg7ulzGNqfv/",
+   "timestamp": "2026-12-14T16:00:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "Check AI maths. Always.",
+   "insights": {
+    "ig_reels_avg_watch_time": 3251,
+    "reels_skip_rate": 85.7,
+    "ig_reels_video_view_total_time": 45516,
+    "reach": 12,
+    "views": 17,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18086219264405838",
    "media_type": "VIDEO",
@@ -84,9 +150,9 @@
    "comments_count": 0,
    "hook": "Where did my Rs 15,000 go?",
    "insights": {
-    "ig_reels_avg_watch_time": 25537,
+    "ig_reels_avg_watch_time": 24572,
     "reels_skip_rate": 0,
-    "ig_reels_video_view_total_time": 51075,
+    "ig_reels_video_view_total_time": 73717,
     "reach": 0,
     "views": 0,
     "saved": 0,
