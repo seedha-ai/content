@@ -1,13 +1,79 @@
 {
- "at_ist": "2026-12-17 20:32",
+ "at_ist": "2026-12-18 20:32",
  "account": {
   "id": "17841480311440495",
   "followers_count": 2,
   "follows_count": 5,
-  "media_count": 82,
+  "media_count": 85,
   "username": "seedha.ai"
  },
  "posts": [
+  {
+   "id": "17971120833218738",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhFwbmjt66V/",
+   "timestamp": "2026-12-18T13:30:04+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "Any code. Explained in 60 seconds.",
+   "insights": {
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0,
+    "ig_reels_video_view_total_time": 0,
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18124548493748798",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhFDzV4SXPI/",
+   "timestamp": "2026-12-18T07:00:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "10 flashcards in 1 minute",
+   "insights": {
+    "ig_reels_avg_watch_time": 1669,
+    "reels_skip_rate": 91.4,
+    "ig_reels_video_view_total_time": 58419,
+    "reach": 28,
+    "views": 36,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17973410994238353",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhDdEaOy4AB/",
+   "timestamp": "2026-12-17T16:00:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "7 OSI layers. 1 silly sentence.",
+   "insights": {
+    "ig_reels_avg_watch_time": 1421,
+    "reels_skip_rate": 92.1,
+    "ig_reels_video_view_total_time": 108026,
+    "reach": 52,
+    "views": 83,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18382382776241646",
    "media_type": "VIDEO",
@@ -18,16 +84,16 @@
    "comments_count": 0,
    "hook": "Offer letter? Read this first.",
    "insights": {
-    "ig_reels_avg_watch_time": 2480,
-    "reels_skip_rate": 76.5,
-    "ig_reels_video_view_total_time": 42166,
-    "reach": 16,
-    "views": 19,
+    "ig_reels_avg_watch_time": 3148,
+    "reels_skip_rate": 83.3,
+    "ig_reels_video_view_total_time": 75568,
+    "reach": 23,
+    "views": 28,
     "saved": 0,
-    "shares": 0,
+    "shares": 1,
     "likes": 0,
     "comments": 0,
-    "total_interactions": 0
+    "total_interactions": 1
    }
   },
   {
