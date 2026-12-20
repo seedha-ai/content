@@ -1,13 +1,79 @@
 {
- "at_ist": "2026-12-19 20:32",
+ "at_ist": "2026-12-20 20:32",
  "account": {
   "id": "17841480311440495",
   "followers_count": 2,
   "follows_count": 5,
-  "media_count": 88,
+  "media_count": 91,
   "username": "seedha.ai"
  },
  "posts": [
+  {
+   "id": "18003920495865841",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhK6BbbgsT-/",
+   "timestamp": "2026-12-20T13:30:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "1 line recruiters read first",
+   "insights": {
+    "ig_reels_avg_watch_time": 649,
+    "reels_skip_rate": 100,
+    "ig_reels_video_view_total_time": 1299,
+    "reach": 2,
+    "views": 2,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18585980482075290",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhKRtr0hiGR/",
+   "timestamp": "2026-12-20T07:00:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "Free AI Plus till 31 Dec",
+   "insights": {
+    "ig_reels_avg_watch_time": 1455,
+    "reels_skip_rate": 89.7,
+    "ig_reels_video_view_total_time": 42204,
+    "reach": 22,
+    "views": 33,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18022123505972427",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhImqHKswd0/",
+   "timestamp": "2026-12-19T16:00:04+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "Teach AI. Find your gaps.",
+   "insights": {
+    "ig_reels_avg_watch_time": 1074,
+    "reels_skip_rate": 91.7,
+    "ig_reels_video_view_total_time": 12892,
+    "reach": 10,
+    "views": 13,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18098466071686145",
    "media_type": "VIDEO",
@@ -18,16 +84,16 @@
    "comments_count": 0,
    "hook": "Cold email. Real reply.",
    "insights": {
-    "ig_reels_avg_watch_time": 1641,
-    "reels_skip_rate": 80,
-    "ig_reels_video_view_total_time": 14771,
-    "reach": 9,
-    "views": 11,
-    "saved": 1,
+    "ig_reels_avg_watch_time": 2249,
+    "reels_skip_rate": 90.9,
+    "ig_reels_video_view_total_time": 49481,
+    "reach": 21,
+    "views": 25,
+    "saved": 2,
     "shares": 0,
     "likes": 0,
     "comments": 0,
-    "total_interactions": 1
+    "total_interactions": 2
    }
   },
   {
@@ -40,11 +106,11 @@
    "comments_count": 0,
    "hook": "Rs 150 a day = Rs 54,750",
    "insights": {
-    "ig_reels_avg_watch_time": 1337,
-    "reels_skip_rate": 83.3,
-    "ig_reels_video_view_total_time": 24073,
-    "reach": 17,
-    "views": 18,
+    "ig_reels_avg_watch_time": 1767,
+    "reels_skip_rate": 78.3,
+    "ig_reels_video_view_total_time": 40658,
+    "reach": 22,
+    "views": 23,
     "saved": 0,
     "shares": 0,
     "likes": 0,
@@ -62,11 +128,11 @@
    "comments_count": 0,
    "hook": "Sleeping at 3 AM? Fix it.",
    "insights": {
-    "ig_reels_avg_watch_time": 3759,
-    "reels_skip_rate": 70.9,
-    "ig_reels_video_view_total_time": 206770,
-    "reach": 50,
-    "views": 62,
+    "ig_reels_avg_watch_time": 3797,
+    "reels_skip_rate": 66.7,
+    "ig_reels_video_view_total_time": 227848,
+    "reach": 56,
+    "views": 67,
     "saved": 0,
     "shares": 1,
     "likes": 0,
