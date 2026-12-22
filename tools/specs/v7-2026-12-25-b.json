@@ -1,0 +1,28 @@
+{
+ "series": "EXAMS WITH AI #9",
+ "hook": "Same mistake 3 times? Stop.",
+ "bad_prompt": "check my test",
+ "bad_reply": "You did well. Keep practising.",
+ "bad_stamp": "Useless.",
+ "good_prompt": "Here are the questions I got wrong: [paste]. Group them by the reason and give 2 drills for each.",
+ "good_reply": "Reason 1: sign errors\nReason 2: rushed reading\nReason 3: weak formula\nDrill the top one first",
+ "tap": 3,
+ "cta": "Save karo. Mock wale dost ko bhejo.",
+ "caps": [
+  "Wahi galti baar baar? Ab roko",
+  "Log likhte hain: test check karo. Milta hai: acha kiya",
+  "Ye type karo: galat sawaal paste. AI wajah ke hisaab se group karega",
+  "Save karo, mock dene wale dost ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v7-2026-12-25-b",
+  "durations": [
+   2.304,
+   3.435,
+   4.864,
+   2.901
+  ]
+ }
+}

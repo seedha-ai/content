@@ -1,0 +1,28 @@
+{
+ "series": "PROMPT UPGRADES #5",
+ "hook": "1 project. 1 LinkedIn post.",
+ "bad_prompt": "write a linkedin post about my project",
+ "bad_reply": "Thrilled to announce that I have successfully completed an amazing journey of learning...",
+ "bad_stamp": "Cringe.",
+ "good_prompt": "Write a 4-line LinkedIn post. Project: [what you built], the problem, 1 number, 1 lesson. No 'thrilled', no emojis.",
+ "good_reply": "Built a bus-pass app for our campus.\nProblem: 20 minute queues.\nNow: 2 minutes, 300 students used it.\nLesson: talk to users before coding.",
+ "tap": 2,
+ "cta": "Save karo. Final year group ko bhejo.",
+ "caps": [
+  "Ek project, ek LinkedIn post",
+  "Log likhte hain: write a post. Result, cringe",
+  "Ye type karo: kya banaya, problem, ek number, aur ek seekh",
+  "Save karo, final year group ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v7-2026-12-26-b",
+  "durations": [
+   2.069,
+   3.307,
+   3.797,
+   2.773
+  ]
+ }
+}

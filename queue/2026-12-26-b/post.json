@@ -4,6 +4,6 @@
   "reel.mp4"
  ],
  "caption": "1 project. 1 LinkedIn post.\n\nCopy this prompt:\nWrite a 4 line LinkedIn post. Project: <what you built>. Problem it solves: <problem>. 1 number: <result>. 1 lesson: <lesson>. No 'thrilled', no emojis.\n\nThe post on screen is an example. Use your real numbers, or leave the number out.\n\nSave this. Send this to your final year project group.\n\n#linkedin #finalyearproject #placements #aiforstudents #chatgpt #seedhaai",
- "experiment": "demo-v2",
+ "experiment": "object-v7",
  "series": "PROMPT UPGRADES #5"
 }

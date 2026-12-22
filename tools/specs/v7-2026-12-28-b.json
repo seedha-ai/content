@@ -1,0 +1,28 @@
+{
+ "series": "LIFE WITH AI #6",
+ "hook": "Shy in English? Practise.",
+ "bad_prompt": "improve my English speaking",
+ "bad_reply": "Read newspapers and watch English movies daily.",
+ "bad_stamp": "Old advice.",
+ "good_prompt": "Be my English speaking partner. Ask 1 question at a time. After each answer, fix 1 mistake.",
+ "good_reply": "AI: What did you do today?\nYou: I am go to college.\nFix: say \"I went to college.\"\nAI: Nice. What did you study?",
+ "tap": 2,
+ "cta": "Save karo. Us dost ko bhejo.",
+ "caps": [
+  "English bolne mein sharam? Practice karo",
+  "Log likhte hain: improve my English. Jawab: newspaper padho",
+  "Ye type karo: ek baar mein ek sawaal, har jawab pe ek galti theek",
+  "Save karo, aur us dost ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v7-2026-12-28-b",
+  "durations": [
+   3.264,
+   3.669,
+   4.544,
+   2.155
+  ]
+ }
+}

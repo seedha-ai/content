@@ -1,0 +1,28 @@
+{
+ "series": "PLACEMENTS WITH AI #9",
+ "hook": "Why should we hire you?",
+ "bad_prompt": "answer why hire me",
+ "bad_reply": "Because I am dedicated and a quick learner.",
+ "bad_stamp": "Heard it.",
+ "good_prompt": "Job post: [paste]. My proof: [paste]. Answer 'Why hire you?' in 3 lines using only my proof.",
+ "good_reply": "You need Excel reports\nI built our fest budget\nRs 80,000, 0 mismatch\nI can do it from week 1",
+ "tap": 2,
+ "cta": "Save karo. Placement buddy ko bhejo.",
+ "caps": [
+  "Why should we hire you? Proof do",
+  "Log likhte hain: jawab bana do. Milta hai: quick learner",
+  "Ye type karo: job post aur apna proof paste. 3 lines, sirf sach",
+  "Save karo, placement wale dost ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v7-2026-12-24-b",
+  "durations": [
+   2.197,
+   3.989,
+   4.587,
+   2.816
+  ]
+ }
+}

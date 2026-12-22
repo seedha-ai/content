@@ -1,0 +1,28 @@
+{
+ "series": "LIFE WITH AI #7",
+ "hook": "New Year goal? Shrink it.",
+ "bad_prompt": "how to be consistent",
+ "bad_reply": "Stay motivated and make a strict daily routine.",
+ "bad_stamp": "Heard it.",
+ "good_prompt": "My 2027 goal: [goal]. Shrink it to a 10 minute daily habit, tied to something I already do.",
+ "good_reply": "Goal: learn to code\nAfter dinner, 10 minutes\nSolve 1 easy problem\nMissed a day? Restart next day",
+ "tap": 2,
+ "cta": "Save karo. Goal partner ko bhejo.",
+ "caps": [
+  "Bada goal January mein hi toot jata hai? Chhota karo",
+  "Log puchte hain: consistent kaise rahu? Jawab: motivated raho",
+  "Ye likho: apne goal ko 10 minute ki aadat banao",
+  "Save karo, goal partner ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v7-2026-12-31-b",
+  "durations": [
+   2.901,
+   3.797,
+   3.115,
+   2.325
+  ]
+ }
+}

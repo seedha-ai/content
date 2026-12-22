@@ -1,0 +1,28 @@
+{
+ "series": "PLACEMENTS WITH AI #14",
+ "hook": "Career gap? Say this.",
+ "bad_prompt": "how to explain gap",
+ "bad_reply": "Be honest and confident about your gap.",
+ "bad_stamp": "How?",
+ "good_prompt": "I had a gap of [months] because [reason]. I did [what]. Write a 3 line honest interview answer.",
+ "good_reply": "I took 8 months after college.\nI helped at home and studied SQL.\nI built 1 sales dashboard.\nNow I am ready for this role.",
+ "tap": 2,
+ "cta": "Save karo. Dost ko bhejo.",
+ "caps": [
+  "Gap ke baare mein pucha? Ghabrao mat",
+  "Log puchte hain: gap kaise explain karu? Jawab: confident raho",
+  "Ye likho: kitna gap, kyun, kya kiya. 3 line ka jawab",
+  "Save karo, dost ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v7-2027-01-01-b",
+  "durations": [
+   2.368,
+   3.861,
+   3.456,
+   1.771
+  ]
+ }
+}

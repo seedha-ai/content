@@ -3,7 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "experiment": "demo-v3-ring",
+ "experiment": "object-v7",
  "series": "PLACEMENTS WITH AI #12",
  "caption": "Empty README? 2 minutes.\n\nCopy this prompt:\nWrite a README for my project: what it does, how to run it, tech used, and a screenshot slot. Code: <paste>\n\nRun the commands yourself before you publish. Remove any keys from the code you paste.\n\nSave this. Send it to your coder friend.\n\n#github #coding #placements #developers #chatgpt #seedhaai"
 }

@@ -127,3 +127,10 @@ Blocking checks for the owner: Account Status (recommendation eligibility), and 
 | 12 Dec (night) | Lesson: best of last 48 h was '1 research paper. 10 minutes. 4 prompts.' (reach 61, 2 saves; other five 2 to 19, 0 saves): number plus a finished output from your own paste. Change: 21 v2 reels for 20 to 26 Dec with number or contrast hooks and paste-your-thing prompts; 20 Dec noon is the verified Google AI Plus student offer. | 13 Dec: first v2 and demo-hinglish reels, judge skip (under 80), watch (3 s), reach (50), shares. |
 | 12 Dec | Reset: reach 50 to 6.5 per reel, followers 2. 3 a day kept (owner), new Real demo format, Hinglish voice, Audio API test. | (judge on skip rate and reach) |
 | 3 to 9 Dec (planned before the rebuild) | a = prompt-fix on career and study pain; b = "N prompts to save" lists plus 2 news (Google AI Plus deadline, AI in schools); c = new "One trick" 12 s reels (shorter test) | (fill from metrics) |
+
+## 20 Dec plan: object opening test (v7)
+- Why: 13 to 19 Dec demo reels cut median skip from ~95% to ~84%, but watch stayed ~1.6 s and median reach ~20. Top pages open on a face or a real object; no face allowed here.
+- tools/object_reel.py (v7): frame 0 is a real-looking phone (bezel, glass, shadow, slight tilt) showing the finished answer, with a finger tap and highlight on the key line; then the reel plays as a full-screen chat screen recording (composer typing, send, reply). Same spec keys as demo_reel plus "tap" (reply line to tap).
+- A/B: the 7 PM slot (b) from 24 Dec to 1 Jan is object-v7 (9 reels). Same topic, hook, prompts, replies, captions and voice as the demo reel it replaced, so only the opening and screen style differ. Slots a and c stay demo format as the control.
+- Never rebuild a folder tagged "object-v7" before 2 Jan, in any loop step.
+- Judge on 2 Jan (24 h+ after the last one): object-v7 vs same-days a/c on median skip, watch, reach, shares. If object-v7 median watch is 0.5 s+ higher or skip 5 points+ lower, make v7 the default for all slots. If not, test a before/after split opening next.

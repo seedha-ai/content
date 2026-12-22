@@ -1,0 +1,28 @@
+{
+ "series": "PLACEMENTS WITH AI #11",
+ "hook": "Salary question? Say this.",
+ "bad_prompt": "what salary should I say?",
+ "bad_reply": "Say a fair number based on market standards.",
+ "bad_stamp": "Vague.",
+ "good_prompt": "Fresher, [role] in [city]. Write a 3-line answer to \"expected salary\" without underselling me.",
+ "good_reply": "\"I have looked at fresher pay for this role in this city.\nI expect Rs [X] to [Y] LPA,\nand I am open to discuss.\"",
+ "tap": 1,
+ "cta": "Save karo. Interview wale dost ko bhejo.",
+ "caps": [
+  "Expected salary? Ye bolo",
+  "Log poochte hain: kya bolun? Jawab: fair number",
+  "Ye type karo: role aur shehar batao, 3 line ka jawab maango",
+  "Save karo, interview wale dost ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v7-2026-12-27-b",
+  "durations": [
+   2.923,
+   3.435,
+   4.053,
+   2.944
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "series": "PLACEMENTS WITH AI #13",
+ "hook": "Any questions for us?",
+ "bad_prompt": "what should I ask HR",
+ "bad_reply": "Ask about salary, leave and company culture.",
+ "bad_stamp": "Basic.",
+ "good_prompt": "I have an interview for [role] at [company]. Job post: [paste]. Give 3 smart questions to ask them.",
+ "good_reply": "What does week 1 look like?\nWhat makes someone good here?\nWhat is the team building now?\nAsk 1 follow-up to the answer.",
+ "tap": 1,
+ "cta": "Save karo. Interview wale dost ko bhejo.",
+ "caps": [
+  "Interview ke end mein 'no sir' mat bolo",
+  "Log puchte hain: HR se kya puchu? Jawab: salary, leave",
+  "Ye likho: role, job post, aur 3 smart sawaal maango",
+  "Save karo, interview wale dost ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v7-2026-12-30-b",
+  "durations": [
+   2.752,
+   3.307,
+   3.541,
+   2.773
+  ]
+ }
+}

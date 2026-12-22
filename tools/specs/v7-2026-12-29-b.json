@@ -1,0 +1,28 @@
+{
+ "series": "PLACEMENTS WITH AI #12",
+ "hook": "Empty README? 2 minutes.",
+ "bad_prompt": "write a readme",
+ "bad_reply": "# My Project. This is a project made using code.",
+ "bad_stamp": "Skipped.",
+ "good_prompt": "Write a README for my project: what it does, how to run it, tech used, 1 screenshot slot. Code: [paste]",
+ "good_reply": "What it does: 2 lines\nRun it: 3 commands\nTech: the stack you used\nScreenshot: add yours here",
+ "tap": 0,
+ "cta": "Save karo. Coder dost ko bhejo.",
+ "caps": [
+  "GitHub README khaali? 2 minute ka kaam",
+  "Log likhte hain: write a readme. Milti hai 1 line",
+  "Ye type karo: kya karta hai, kaise chalayein, kaun si tech. Code paste",
+  "Save karo, aur coder dost ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "/tmp/content/voice/out",
+  "id": "v7-2026-12-29-b",
+  "durations": [
+   2.773,
+   3.2,
+   4.373,
+   2.325
+  ]
+ }
+}
