@@ -3,6 +3,6 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "2 electives. Pick 1.\n\nCopy this prompt:\nCompare <elective A> and <elective B> for my goal: <goal>. Table: skills, workload, projects. Then 3 questions for seniors.\n\nThe verdict depends on your syllabus. Confirm with seniors before you lock it.\n\nSave this. Send it to your batch group.\n\n#collegelife #electives #engineering #chatgpt #aiforstudents #seedhaai",
- "experiment": "demo-v2"
+ "caption": "Free mock test. 5 minutes.\n\nCopy this prompt:\nMake a 5-question mock test on [topic]. 4 options each. Wait for my answers, then score me and explain each mistake.\n\nPaste your own topic. Check the answers against your textbook.\n\nSave this. Send it to your exam batch group.\n\n#exampreparation #mocktest #studytips #chatgpt #aiforstudents #seedhaai",
+ "experiment": "demo-v8-number"
 }

@@ -3,6 +3,6 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "Trip over. Who owes what?\n\nCopy this prompt:\n<N> friends. <name> paid Rs <amount>, ... Split equally. Who pays whom?\n\nNames and amounts are an example. Add up the totals once before anyone pays.\n\nSave this. Send it to your trip group.\n\n#moneytips #friends #collegetrip #chatgpt #aiforstudents #seedhaai",
- "experiment": "demo-v2"
+ "caption": "Rs 10,000 stipend. Split it.\n\nCopy this prompt:\nStipend Rs 10,000. Rent 4,000, food 3,000, travel 1,000. Split the rest into emergency, skills and fun.\n\nChange the numbers to your own. The split is a starting point, not financial advice.\n\nSave this. Send it to a friend who just started an internship.\n\n#moneytips #stipend #internship #chatgpt #aiforstudents #seedhaai",
+ "experiment": "demo-v8-number"
 }

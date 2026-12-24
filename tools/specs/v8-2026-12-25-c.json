@@ -1,0 +1,27 @@
+{
+ "series": "EXAMS WITH AI #14",
+ "hook": "Free mock test. 5 minutes.",
+ "bad_prompt": "give me questions",
+ "bad_reply": "1. What is photosynthesis? 2. What is gravity? 3. What is an atom?",
+ "bad_stamp": "No score. No feedback.",
+ "good_prompt": "Make a 5-question mock test on [topic]. 4 options each. Wait for my answers, then score me and explain each mistake.",
+ "good_reply": "Q1 to Q5 on your topic\nA, B, C, D options\nYou answer. AI scores you.\nEvery mistake gets a 1-line fix",
+ "cta": "Save karo. Batch ko bhejo.",
+ "caps": [
+  "Free mock test, sirf 5 minute",
+  "Log likhte hain: give me questions",
+  "Ye likho: topic, 5 sawal, 4 option. Phir score aur galti maango.",
+  "Save karo, batch ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v8-2026-12-25-c",
+  "durations": [
+   1.813,
+   3.861,
+   5.269,
+   2.283
+  ]
+ }
+}

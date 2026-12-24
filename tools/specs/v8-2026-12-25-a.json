@@ -1,0 +1,27 @@
+{
+ "series": "MONEY WITH AI #11",
+ "hook": "Rs 10,000 stipend. Split it.",
+ "bad_prompt": "how to manage stipend",
+ "bad_reply": "Save some, spend some, and invest wisely for your future.",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "Stipend Rs 10,000. Rent 4,000, food 3,000, travel 1,000. Split the rest into emergency, skills and fun.",
+ "good_reply": "Needs: Rs 8,000\nLeft: Rs 2,000\nEmergency: Rs 1,000\nSkills Rs 500, fun Rs 500",
+ "cta": "Save karo. Intern dost ko bhejo.",
+ "caps": [
+  "10,000 ka stipend, kaise baantein?",
+  "Log likhte hain: how to manage stipend",
+  "Ye likho: rent, khana, travel. Baaki ka split maango.",
+  "Save karo, intern dost ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v8-2026-12-25-a",
+  "durations": [
+   2.603,
+   4.651,
+   4.267,
+   2.752
+  ]
+ }
+}
