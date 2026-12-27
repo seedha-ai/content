@@ -1,11 +1,11 @@
 {
- "updated_ist": "2026-12-27 20:32",
- "queued_count": 28,
- "queued_days": 10,
+ "updated_ist": "2026-12-27 21:30",
+ "queued_count": 27,
+ "queued_days": 9,
  "last_queued_day": "2027-01-05",
  "next": {
-  "folder": "2026-12-27-c",
-  "due_ist": "2026-12-27 21:30",
+  "folder": "2026-12-28-a",
+  "due_ist": "2026-12-28 12:30",
   "status": "queued"
  },
  "failed": [
@@ -17,15 +17,6 @@
   }
  ],
  "recent_published": [
-  {
-   "folder": "2026-12-25-c",
-   "due_ist": "2026-12-25 21:30",
-   "status": "published",
-   "media_id": "17960580345296777",
-   "id": "17960580345296777",
-   "permalink": "https://www.instagram.com/reel/DhYDa1shLsx/",
-   "timestamp": "2026-12-25T16:00:02+0000"
-  },
   {
    "folder": "2026-12-26-a",
    "due_ist": "2026-12-26 12:30",
@@ -70,6 +61,15 @@
    "id": "17887418151631211",
    "permalink": "https://www.instagram.com/reel/Dhc7lH5NCfG/",
    "timestamp": "2026-12-27T13:30:03+0000"
+  },
+  {
+   "folder": "2026-12-27-c",
+   "due_ist": "2026-12-27 21:30",
+   "status": "published",
+   "media_id": "17889533940626916",
+   "id": "17889533940626916",
+   "permalink": "https://www.instagram.com/reel/DhdNBr2Tw_R/",
+   "timestamp": "2026-12-27T16:00:03+0000"
   }
  ]
 }
