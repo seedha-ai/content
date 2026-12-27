@@ -1,0 +1,27 @@
+{
+ "series": "PLACEMENTS WITH AI #17",
+ "hook": "GD tomorrow? 3 points ready.",
+ "bad_prompt": "GD topic AI jobs",
+ "bad_reply": "AI is a very important topic in today's world with both pros and cons.",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "GD tomorrow: Will AI take fresher jobs? Give 1 opening line, 2 points for, 2 against, 1 fact with source.",
+ "good_reply": "Open: AI changes jobs first.\nFor: routine tasks automate\nAgainst: AI/ML hiring up 29% (Naukri)\nClose: skills beat degrees",
+ "cta": "Save karo. GD partner ko bhejo.",
+ "caps": [
+  "Kal GD hai? 3 points ready",
+  "Log likhte hain: GD topic AI jobs",
+  "Ye likho: topic, opening line, dono side ke points, ek fact with source.",
+  "Save karo, GD partner ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v9-2027-01-04-b",
+  "durations": [
+   2.091,
+   4.395,
+   5.355,
+   2.859
+  ]
+ }
+}

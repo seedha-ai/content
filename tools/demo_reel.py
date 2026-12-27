@@ -1,4 +1,4 @@
-"""Real demo reels (v6: series chip + hook_size, 12 Dec takeover plan).
+"""Real demo reels (v6: series chip + hook_size, 12 Dec takeover plan; v9: "open": "split").
 
 Why: fast_reel text cards held ~93% skip. This format shows the real AI answer on screen from frame 0,
 then the weak prompt vs the strong prompt inside a phone-style chat, with Hinglish voice and live captions.
@@ -8,6 +8,8 @@ Sections (lengths follow the voice lines):
   1 bad  : "Most people type" + weak prompt + bland answer + stamp
   2 good : "Type this" + strong prompt typed + answer revealed line by line
   3 cta  : CTA on top, phone keeps the answer
+  v9 "open": "split": frame 0 shows the weak answer (red WEAK tag) above the strong answer (green STRONG tag),
+  a before vs after inside 1 phone, instead of prompt + answer.
 Captions: spec["caps"][i] (Roman Hinglish) for voice line i, words light up as the line plays.
 Usage: python3 demo_reel.py spec.json out.mp4
 """
@@ -107,6 +109,28 @@ def build(spec):
         fA = BOLD(_s)
         if lines_of(_d, spec["good_reply"], fA) * _s * 1.28 + 60 <= _room:
             break
+    # split opening: weak reply on top, strong reply below; biggest font that fits
+    fB = REG(40)
+    _sy = PY0 + 120 + 64 + msg(_d, PY0 + 184, spec["bad_reply"], fB, False, maxh=230) + 34 + 64
+    for _s2 in range(56, 33, -2):
+        fS = BOLD(_s2)
+        if lines_of(_d, spec["good_reply"], fS) * _s2 * 1.28 + 60 <= PY1 - _sy - 30:
+            break
+
+    def tag(d, x, y, text, col):
+        w = d.textlength(text, font=BOLD(32)) + 44
+        d.rounded_rectangle([x, y, x + w, y + 50], 25, fill=col)
+        d.text((x + w / 2, y + 25), text, font=BOLD(32), fill=CHALK, anchor="mm")
+
+    def split_open(d):
+        phone(d, "Same question")
+        y = PY0 + 120
+        tag(d, PX0 + 40, y, "WEAK", RED); y += 64
+        h = msg(d, y, spec["bad_reply"], fB, False, maxh=230)
+        d.line([PX0 + 50, y + h / 2, PX1 - 60, y + h / 2], fill=RED, width=6)  # struck out
+        y += h + 34
+        tag(d, PX0 + 40, y, "STRONG", GREEN); y += 64
+        msg(d, y, spec["good_reply"], fS, False, maxh=PY1 - y - 30, accent=True)
 
     def frame(t):
         im = Image.new("RGB", (W, H), INK); d = ImageDraw.Draw(im)
@@ -123,14 +147,18 @@ def build(spec):
         if sec == 0:
             top_text(d, spec["hook"], start=spec.get("hook_size", 104))
             bw = int((W - 280) * ease(t / 1.0)); d.rectangle([140, 612, 140 + bw, 622], fill=HALDI)
-            phone(d)
-            y = PY0 + 130
-            y += msg(d, y, spec["good_prompt"], fP, True, maxh=300) + 26
-            msg(d, y, spec["good_reply"], fA, False, maxh=PY1 - y - 30, accent=True)
-            if spec.get("circle") is not None:  # red ring on the payoff line
+            if spec.get("open") == "split":
+                split_open(d)
+            else:
+                phone(d)
+                y = PY0 + 130
+                y += msg(d, y, spec["good_prompt"], fP, True, maxh=300) + 26
+                msg(d, y, spec["good_reply"], fA, False, maxh=PY1 - y - 30, accent=True)
+            if spec.get("circle") is not None and spec.get("open") != "split":  # red ring on the payoff line
                 circle_line(d, y, spec["good_reply"], fA, spec["circle"])
-            d.rounded_rectangle([PX1 - 230, PY0 + 22, PX1 - 30, PY0 + 74], 26, fill=GREEN)
-            d.text((PX1 - 130, PY0 + 48), "RESULT", font=BOLD(32), fill=CHALK, anchor="mm")
+            if spec.get("open") != "split":
+                d.rounded_rectangle([PX1 - 230, PY0 + 22, PX1 - 30, PY0 + 74], 26, fill=GREEN)
+                d.text((PX1 - 130, PY0 + 48), "RESULT", font=BOLD(32), fill=CHALK, anchor="mm")
         elif sec == 1:
             pill(d, "What most people type", RED, 300, mark="x")
             top_text(d, "", 0, 0)

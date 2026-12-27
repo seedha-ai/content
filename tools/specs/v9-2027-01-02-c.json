@@ -1,0 +1,28 @@
+{
+ "series": "EXAMS WITH AI #15",
+ "hook": "20 definitions. 2 lines each.",
+ "bad_prompt": "explain DBMS terms",
+ "bad_reply": "DBMS has many important terms like normalization, keys and transactions which are used in...",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "Unit 2 DBMS. List 20 exam definitions, 2 lines each, simple words, 1 example each.",
+ "good_reply": "Primary key: unique ID for a row.\nEg: roll number.\nForeign key: links to another table.\nEg: dept_id in Student.",
+ "cta": "Save karo. Exam group ko bhejo.",
+ "caps": [
+  "20 definitions, 2 line mein",
+  "Log likhte hain: explain DBMS terms",
+  "Ye likho: unit, 20 definitions, 2 lines, 1 example.",
+  "Save karo, exam group mein bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v9-2027-01-02-c",
+  "durations": [
+   2.048,
+   4.395,
+   3.776,
+   2.411
+  ]
+ },
+ "open": "split"
+}

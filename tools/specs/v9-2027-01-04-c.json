@@ -1,0 +1,28 @@
+{
+ "series": "EXAMS WITH AI #16",
+ "hook": "100 pages. 4 days.",
+ "bad_prompt": "how to study fast",
+ "bad_reply": "Stay focused, avoid distractions and take regular breaks.",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "Exam in 4 days, 100 pages, 5 hours a day. Split pages per day, keep day 4 for revision and PYQs.",
+ "good_reply": "Day 1: pages 1 to 35\nDay 2: pages 36 to 70\nDay 3: pages 71 to 100\nDay 4: revise + 2 PYQ papers",
+ "cta": "Save karo. Exam group ko bhejo.",
+ "caps": [
+  "100 pages, 4 din",
+  "Log likhte hain: how to study fast",
+  "Ye likho: din, pages, roz ke ghante. Last din revision rakho.",
+  "Save karo, exam group mein bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v9-2027-01-04-c",
+  "durations": [
+   1.408,
+   3.541,
+   5.035,
+   2.411
+  ]
+ },
+ "open": "split"
+}

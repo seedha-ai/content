@@ -1,0 +1,9 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "caption": "3 phone plans. Cheapest per GB?\n\nCopy this prompt:\nA: Rs 299, 28 days, 1.5 GB/day. B: Rs 349, 28 days, 2 GB/day. C: Rs 859, 84 days, 2 GB/day. Cost per GB and per month?\n\nExample plans only. Paste the current plans from your operator's app.\n\nWhich plan are you on? Comment A, B or C.\n\nSave this. Send this to your family group.\n\n#recharge #moneytips #studentlife #chatgpt #aiforstudents #seedhaai",
+ "experiment": "demo-v9-control",
+ "series": "MONEY WITH AI #14"
+}

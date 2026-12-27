@@ -1,0 +1,27 @@
+{
+ "series": "COLLEGE WITH AI #8",
+ "hook": "Assignment due. 1 hour left.",
+ "bad_prompt": "write assignment on cloud computing",
+ "bad_reply": "Cloud computing is the delivery of computing services over the internet...",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "1 hour left. Topic: cloud computing, 1,000 words. Give headings, 3 points each, 2 diagrams to draw.",
+ "good_reply": "1. Intro: what, why\n2. Models: IaaS, PaaS, SaaS\n3. Pros and risks\nDraw: service stack, deploy types",
+ "cta": "Save karo. Class group ko bhejo.",
+ "caps": [
+  "Assignment, 1 ghanta bacha",
+  "Log likhte hain: write assignment on cloud computing",
+  "Ye likho: time, topic, words. Headings aur diagrams maango.",
+  "Save karo, class group mein bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v9-2027-01-03-b",
+  "durations": [
+   2.368,
+   5.675,
+   5.525,
+   2.261
+  ]
+ }
+}

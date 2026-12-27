@@ -1,0 +1,9 @@
+{
+ "type": "reel",
+ "files": [
+  "reel.mp4"
+ ],
+ "caption": "Make AI grade itself.\n\nCopy this prompt:\nExplain recursion for a viva. Then grade your answer out of 10 and rewrite it to score 10.\n\nAdd the grade-and-rewrite line to any prompt.\n\nWhat should AI grade next? Comment a topic.\n\nSave this. Send this to your coding friend.\n\n#promptengineering #coding #viva #chatgpt #aiforstudents #seedhaai",
+ "experiment": "split-v9",
+ "series": "PROMPT UPGRADES #8"
+}

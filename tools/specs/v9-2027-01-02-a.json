@@ -1,0 +1,27 @@
+{
+ "series": "MONEY WITH AI #12",
+ "hook": "Rs 3,000. 2-day trip.",
+ "bad_prompt": "plan a cheap trip",
+ "bad_reply": "Choose a budget destination, travel off-season and book in advance.",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "4 friends from Pune, Rs 3,000 each, 2 days. Split travel, stay, food. Keep Rs 300 buffer.",
+ "good_reply": "Travel: Rs 800\nStay: Rs 1,000\nFood: Rs 900\nBuffer: Rs 300",
+ "cta": "Save karo. Trip group ko bhejo.",
+ "caps": [
+  "3,000 mein 2 din ka trip?",
+  "Log likhte hain: plan a cheap trip",
+  "Ye likho: kitne log, budget, din. Split maango.",
+  "Save karo, trip group mein bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v9-2027-01-02-a",
+  "durations": [
+   2.027,
+   4.032,
+   5.056,
+   2.176
+  ]
+ }
+}

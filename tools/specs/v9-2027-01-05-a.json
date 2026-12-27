@@ -1,0 +1,27 @@
+{
+ "series": "LIFE WITH AI #8",
+ "hook": "6 hours screen time? Halve it.",
+ "bad_prompt": "how to reduce screen time",
+ "bad_reply": "Set limits, turn off notifications and spend more time outdoors.",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "My screen time is 6 hours, 3 on reels. Make a 7-day plan to reach 3 hours. 1 small change a day.",
+ "good_reply": "Day 1: reels app off home screen\nDay 2: 20-min timer on reels\nDay 3: phone out of bed\nDay 7 target: 3 hours",
+ "cta": "Save karo. Roommate ko bhejo.",
+ "caps": [
+  "6 ghante screen time? Aadha karo",
+  "Log likhte hain: how to reduce screen time",
+  "Ye likho: kitna time, kahan jaata hai. Roz 1 chhota change maango.",
+  "Save karo, roommate ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v9-2027-01-05-a",
+  "durations": [
+   2.432,
+   3.968,
+   4.565,
+   2.411
+  ]
+ }
+}

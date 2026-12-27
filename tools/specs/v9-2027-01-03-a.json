@@ -1,0 +1,27 @@
+{
+ "series": "MONEY WITH AI #13",
+ "hook": "Rs 2,340 bill. 4 flatmates.",
+ "bad_prompt": "split bill",
+ "bad_reply": "Divide the total amount equally among all members.",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "Bill Rs 2,340. Rahul paid 1,500, Aman 840, Neha and Sam 0. 4 share equally. Who pays whom?",
+ "good_reply": "Each share: Rs 585\nNeha pays Rahul Rs 585\nSam pays Rahul Rs 330\nSam pays Aman Rs 255",
+ "cta": "Save karo. Flat group ko bhejo.",
+ "caps": [
+  "2,340 ka bill, 4 flatmates",
+  "Log likhte hain: split bill",
+  "Ye likho: kisne kitna diya. Puchho kaun kisko de.",
+  "Save karo, flat group mein bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v9-2027-01-03-a",
+  "durations": [
+   2.667,
+   3.243,
+   3.84,
+   2.219
+  ]
+ }
+}

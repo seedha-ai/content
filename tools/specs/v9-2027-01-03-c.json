@@ -1,0 +1,28 @@
+{
+ "series": "PLACEMENTS WITH AI #16",
+ "hook": "Percentages in 10 seconds.",
+ "bad_prompt": "percentage tricks",
+ "bad_reply": "Percentage means per hundred. To find a percentage, divide by the total and multiply by 100.",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "Teach me 3 mental tricks for aptitude percentages. 1 solved example each, under 10 seconds.",
+ "good_reply": "18% of 50 = 50% of 18 = 9\n10% of 730: move decimal = 73\n15% of 80: 10% + half = 12",
+ "cta": "Save karo. Aptitude buddy ko bhejo.",
+ "caps": [
+  "Percentage, 10 second mein",
+  "Log likhte hain: percentage tricks",
+  "Ye likho: 3 tricks, har ek ka solved example.",
+  "Save karo, aptitude buddy ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v9-2027-01-03-c",
+  "durations": [
+   1.813,
+   4.139,
+   3.584,
+   3.2
+  ]
+ },
+ "open": "split"
+}

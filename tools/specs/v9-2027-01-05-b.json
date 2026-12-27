@@ -1,0 +1,27 @@
+{
+ "series": "COLLEGE WITH AI #9",
+ "hook": "Lab record due? 20 minutes.",
+ "bad_prompt": "write lab record",
+ "bad_reply": "A lab record contains the aim, apparatus, procedure and result of an experiment.",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "Physics lab, Ohm's law. My readings: 1V 0.1A, 2V 0.2A, 3V 0.3A. Write aim, procedure in 5 steps, result.",
+ "good_reply": "Aim: verify Ohm's law\nProcedure: 5 steps ready\nR = V/I = 10 ohm\nResult: V and I proportional",
+ "cta": "Save karo. Lab partner ko bhejo.",
+ "caps": [
+  "Lab record, 20 minute mein",
+  "Log likhte hain: write lab record",
+  "Ye likho: experiment, apni readings. Aim, steps, result maango.",
+  "Save karo, lab partner ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v9-2027-01-05-b",
+  "durations": [
+   1.877,
+   3.733,
+   4.672,
+   2.795
+  ]
+ }
+}

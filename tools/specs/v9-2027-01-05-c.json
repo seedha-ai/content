@@ -1,0 +1,28 @@
+{
+ "series": "PROMPT UPGRADES #8",
+ "hook": "Make AI grade itself.",
+ "bad_prompt": "explain recursion",
+ "bad_reply": "Recursion is when a function calls itself to solve a problem.",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "Explain recursion for a viva. Then grade your answer out of 10 and rewrite it to score 10.",
+ "good_reply": "Score: 6/10\nMissing: base case, stack\nRewrite: calls itself, stops\nat a base case. Eg: factorial.",
+ "cta": "Save karo. Coding dost ko bhejo.",
+ "caps": [
+  "AI se khud ka answer grade karao",
+  "Log likhte hain: explain recursion",
+  "Ye likho: answer do, 10 mein grade karo, phir 10/10 wala likho.",
+  "Save karo, coding dost ko bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v9-2027-01-05-c",
+  "durations": [
+   2.389,
+   3.499,
+   4.48,
+   2.731
+  ]
+ },
+ "open": "split"
+}
