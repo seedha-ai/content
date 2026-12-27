@@ -1,13 +1,79 @@
 {
- "at_ist": "2026-12-26 20:33",
+ "at_ist": "2026-12-27 20:32",
  "account": {
   "id": "17841480311440495",
   "followers_count": 2,
   "follows_count": 7,
-  "media_count": 109,
+  "media_count": 112,
   "username": "seedha.ai"
  },
  "posts": [
+  {
+   "id": "17887418151631211",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dhc7lH5NCfG/",
+   "timestamp": "2026-12-27T13:30:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "Salary question? Say this.",
+   "insights": {
+    "ig_reels_avg_watch_time": 930,
+    "reels_skip_rate": 97.6,
+    "ig_reels_video_view_total_time": 38131,
+    "reach": 41,
+    "views": 46,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18110328029093379",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhcO9Nez_Wi/",
+   "timestamp": "2026-12-27T07:00:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "Used phone? Check first.",
+   "insights": {
+    "ig_reels_avg_watch_time": 1170,
+    "reels_skip_rate": 100,
+    "ig_reels_video_view_total_time": 15211,
+    "reach": 10,
+    "views": 13,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18104407133439903",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhaoUFkOoVw/",
+   "timestamp": "2026-12-26T16:00:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "Say no. Stay friends.",
+   "insights": {
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0,
+    "ig_reels_video_view_total_time": 0,
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18115191140569586",
    "media_type": "VIDEO",
@@ -18,11 +84,11 @@
    "comments_count": 0,
    "hook": "1 project. 1 LinkedIn post.",
    "insights": {
-    "ig_reels_avg_watch_time": 560,
-    "reels_skip_rate": 100,
-    "ig_reels_video_view_total_time": 2804,
-    "reach": 5,
-    "views": 5,
+    "ig_reels_avg_watch_time": 1461,
+    "reels_skip_rate": 87.5,
+    "ig_reels_video_view_total_time": 11692,
+    "reach": 8,
+    "views": 9,
     "saved": 0,
     "shares": 0,
     "likes": 0,
@@ -40,11 +106,11 @@
    "comments_count": 0,
    "hook": "Rejected? Send this 1 mail.",
    "insights": {
-    "ig_reels_avg_watch_time": 2549,
-    "reels_skip_rate": 50,
-    "ig_reels_video_view_total_time": 2549,
-    "reach": 1,
-    "views": 2,
+    "ig_reels_avg_watch_time": 812,
+    "reels_skip_rate": 100,
+    "ig_reels_video_view_total_time": 6498,
+    "reach": 7,
+    "views": 8,
     "saved": 0,
     "shares": 0,
     "likes": 0,
@@ -2140,72 +2206,6 @@
     "likes": 2,
     "comments": 0,
     "total_interactions": 2
-   }
-  },
-  {
-   "id": "18578925976076370",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgCHIGIiHO8/",
-   "timestamp": "2026-11-22T07:00:03+0000",
-   "like_count": 0,
-   "comments_count": 0,
-   "hook": "Fresher AI/ML hiring is up 19% according to Naukri's September 2026 data. Hiring for peopl",
-   "insights": {
-    "ig_reels_avg_watch_time": 862,
-    "reels_skip_rate": 95.4,
-    "ig_reels_video_view_total_time": 112183,
-    "reach": 124,
-    "views": 138,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "17953946280289261",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgAO9swCPUu/",
-   "timestamp": "2026-11-21T13:30:03+0000",
-   "like_count": 0,
-   "comments_count": 0,
-   "hook": "Study from your own notes with NotebookLM.",
-   "insights": {
-    "ig_reels_avg_watch_time": 1566,
-    "reels_skip_rate": 91.9,
-    "ig_reels_video_view_total_time": 134727,
-    "reach": 52,
-    "views": 89,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "18164775574452695",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Df_iVKWj9T8/",
-   "timestamp": "2026-11-21T07:00:02+0000",
-   "like_count": 0,
-   "comments_count": 0,
-   "hook": "Your resume is not getting shortlisted because the ask is vague.",
-   "insights": {
-    "ig_reels_avg_watch_time": 933,
-    "reels_skip_rate": 98.1,
-    "ig_reels_video_view_total_time": 49486,
-    "reach": 53,
-    "views": 58,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0
    }
   }
  ]
