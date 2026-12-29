@@ -5,7 +5,7 @@ Brand: Ink Indigo #16164A, Haldi #F5B800, Chalk #F4F6FA. Fonts: Instrument Serif
 
 ## Aim and scoreboard
 Aim: grow @seedha.ai to its full potential as India's simplest AI-for-students page. Learn, understand, improvise, repeat, twice a week.
-- **North star:** followers.
+- **North star:** followers. Goal (29 Dec): 10 by 5 Jan, 25 by 10 Jan, 50 by 15 Jan, 200 by 31 Jan. Every decision is judged by followers gained, not by reach or skip alone.
 - **Leading signals per reel (in this order):** skip rate (`reels_skip_rate`, % who leave in the first 3 s; target under 60%), average watch time (`ig_reels_avg_watch_time`), then reach, shares and saves per 1,000 reach, follows gained. Reach shows the hook and format work; shares and saves show the value; follows show the page promise works.
 - **Weekly target:** beat last week's median reach per reel and shares per 1,000 reach. If two weeks in a row miss, change the format, not just the topic.
 - **Milestones:** first 100 followers, then 1,000 (trial reels and carousels come back here), then 10,000.
@@ -24,7 +24,7 @@ Aim: grow @seedha.ai to its full potential as India's simplest AI-for-students p
 5. **Queue** at least 10 days ahead, so one missed week never stops posting.
 
 ## Schedule
-Three reels a day from 3 Dec 2026: 12:30 PM IST (slot a), 7:00 PM IST (slot b), 9:30 PM IST (slot c, Indian prime time). Folders: `queue/YYYY-MM-DD-a|b|c/` with `post.json` (`{"type":"reel","files":["reel.mp4"],"caption":"..."}`) and the media file.
+Three reels a day from 3 Dec 2026 to 1 Jan 2027. From 2 Jan 2027: ONE reel a day at 9:30 PM IST (slot c, Indian prime time). Slots a and b get held.json (not posted). The publisher still supports all three slots. Folders: `queue/YYYY-MM-DD-a|b|c/` with `post.json` (`{"type":"reel","files":["reel.mp4"],"caption":"..."}`) and the media file.
 The publisher keeps itself running (each run starts the next). It prepares 60 minutes early and publishes on the minute.
 
 ## What the data says so far
@@ -87,7 +87,7 @@ Never like, follow or comment from the user's personal profile. Never post anyth
 Facts: followers 2 after 26 days and 65 posts. Median reach per reel fell from 50 (27 Nov to 4 Dec) to 6.5 (5 to 11 Dec). Skip rate about 93% in both weeks, watch 1.2 to 1.6 s. 0 shares in the last week.
 Read: Instagram gave the new account a test boost, saw 93% skips on 3 near-identical text reels a day, and stopped testing us. Tweaks (colour, voice, length) did not move skip rate. The format itself fails: animated text cards on a plain background with a synthetic beat look like every templated page, and the page speaks English while Indian students scroll in Hinglish.
 Decisions:
-1. Volume (owner decision, 12 Dec): keep 3 reels a day (12:30, 19:00, 21:30 IST); more if data supports it. Never drop to 1 a day. Improve the content every day instead.
+1. Volume: REPLACED 29 Dec. From 2 Jan 2027: 1 reel a day at 9:30 PM IST (slot c). Owner gave full authority on 29 Dec. See "29 Dec plan: follower goal, 1 a day, distribution".
 2. New format "Real demo": show the actual AI result on screen (phone-style chat with the real answer, a before vs after), Hinglish voiceover, captions, answer visible inside 2 s. No intro card.
 3. Trending audio: test Instagram's Audio API (audio attached at publish) against our own beat.
 4. Carousels back as a second format (saves and shares) once reels recover.
@@ -110,6 +110,22 @@ Blocking checks for the owner: Account Status (recommendation eligibility), and 
 - Scoreboard 13 to 19 Dec: median skip under 80% (baseline 93), median watch 3 s+ (baseline 1.2), median reach 50+ (baseline 6.5), 1+ share a day, profile visits above 0, followers 2 to 20.
 - If after 6 v2 reels median skip is still over 90%: change the frame-0 visual (before/after split screen or screen-recording look), not the topic.
 - Comparison: 13 Dec 7 PM and 9:30 PM are "demo-hinglish" (v5, no chip); the rest of 13 to 16 Dec are "demo-v2".
+
+## 29 Dec plan: follower goal, 1 a day, distribution
+Why: followers 2 flat since 13 Dec after 115 posts. Content tweaks (demo v2, ring, number hooks, v7 object, v9 split) moved skip from ~95% to ~88% but gave 0 follows. Reach per reel stays 5 to 50, so Instagram shows us to a few strangers and stops. We post 21 reels a week; the pages that grow (@decodewithavyay, @techyrohit.ai) post 1 to 2 strong ones.
+**Goal (followers, from metrics account.followers_count):** 10 by 5 Jan, 25 by 10 Jan, 50 by 15 Jan, 200 by 31 Jan.
+**Checkpoint 8 Jan:** if under 15, change the approach (not a tweak): switch to carousel-first lists (saves and shares) or a different series promise, and say so in the report.
+**Volume:** 1 reel a day at 9:30 PM IST (slot c) from 2 Jan. Slot c had the best skip and watch since 13 Dec (median skip 85.7 vs a 91.7 and b 90.9; watch 2.1 s vs 1.5 s). Slots a and b of every day get held.json. Held reels are a bank of ready reels; reuse one if a c reel cannot be built.
+**What every reel is:** one own-number or deadline problem a student has today, solved on screen with a finished answer (the only reels that held viewers: 13 Dec exam 5 din skip 73.9 watch 3.5 s; 21 Dec Rs 2,000 meals 73.7 / 3.0 s; 28 Dec 68% attendance 65.4 / 3.5 s). Series chip stays. Spend the time saved by 1 a day on the hook and the first second, and QA.
+**2 to 5 Jan (re-planned 29 Dec):** kept the strongest per day in slot c: 2 Jan Rs 3,000 2-day trip (MONEY #12, moved from a), 3 Jan Assignment due 1 hour left (COLLEGE #8, moved from b), 4 Jan 100 pages 4 days (EXAMS #16, split-v9, already c), 5 Jan Lab record due 20 minutes (COLLEGE #9, moved from b). The other 8 are held; the replaced split-v9 c reels are in bank/.
+**object-v7 (7 PM, 24 Dec to 1 Jan):** no lift so far (24 to 28 Dec n5 median reach 10, skip 93.8, watch 1.15 s vs same-day a/c better on skip and watch). Final verdict 2 Jan; do not make v7 the default unless the rule in the 20 Dec plan is met.
+**Distribution the page runs itself:**
+- Captions: first line = the hook with searchable words (ChatGPT, prompt, exam, placement, budget); a 1-word comment question; a follow line ("Follow @seedha.ai for 1 AI fix for student life, every night at 9:30.").
+- Series as the reason to follow: keep series numbers counting; end the voice CTA with the next episode where natural.
+- Watch every reel's follows and profile visits (insights) and report followers gained per reel weekly.
+**Comment replies (owner agreed the approach 29 Dec):** reply only from @seedha.ai, only on our own posts, within a day; 1 or 2 short sentences in the commenter's language (English or Hinglish); thank, answer or add one useful next step, end with a small question when it fits; no links, no asking to DM, no promises, no personal details, at most 1 emoji. Skip spam, abuse, links, self-promotion, money or health questions beyond the reel's prompt, and anything about the owner. Every reply is public and goes out in the page's name, so the loop DRAFTS replies and never posts them; the drafts go in the report for a one-tap yes.
+**Collabs:** 10 DM drafts (29 Dec) for the owner to send from @seedha.ai in the app; if a page says yes, build their reel first (they approve it), post as an Instagram Collab.
+**Owner-only:** pin 3 best reels on the profile (13 Dec exam plan, 21 Dec Rs 2,000 meals, 28 Dec 68% attendance). Trending audio cannot be attached through the Instagram API; it would need the app.
 
 ## Experiment log
 | Week | Change | Result |

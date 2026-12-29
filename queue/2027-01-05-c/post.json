@@ -3,7 +3,8 @@
  "files": [
   "reel.mp4"
  ],
- "caption": "Make AI grade itself.\n\nCopy this prompt:\nExplain recursion for a viva. Then grade your answer out of 10 and rewrite it to score 10.\n\nAdd the grade-and-rewrite line to any prompt.\n\nWhat should AI grade next? Comment a topic.\n\nSave this. Send this to your coding friend.\n\n#promptengineering #coding #viva #chatgpt #aiforstudents #seedhaai",
- "experiment": "split-v9",
- "series": "PROMPT UPGRADES #8"
+ "caption": "Lab record due? 20 minutes.\n\nCopy this prompt:\nPhysics lab, Ohm's law. My readings: 1V 0.1A, 2V 0.2A, 3V 0.3A. Write aim, procedure in 5 steps, result.\n\nUse your own readings, never made-up ones. AI only formats what you measured.\n\nWhich lab is due next? Comment it.\n\nSave this. Send this to your lab partner.\n\nFollow @seedha.ai for 1 AI fix for student life, every night at 9:30.\n\n#labrecord #engineeringstudents #collegelife #chatgpt #aiforstudents #seedhaai",
+ "experiment": "demo-v9-control",
+ "series": "COLLEGE WITH AI #9",
+ "moved_from": "2027-01-05-b"
 }
