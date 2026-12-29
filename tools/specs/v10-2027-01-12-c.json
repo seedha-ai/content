@@ -1,0 +1,28 @@
+{
+ "hook": "Rs 30,000 laptop by June?",
+ "bad_prompt": "how to save money for laptop",
+ "bad_reply": "Set a budget, cut unnecessary expenses and save a fixed amount every month.",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "Laptop Rs 30,000 by 30 June. Stipend Rs 9,000 a month from January. How much to save monthly and what is left?",
+ "good_reply": "Save: Rs 5,000 a month\nJan to Jun: 6 months\nLeft to spend: Rs 4,000\nDone by 30 June",
+ "caps": [
+  "30,000 ka laptop, June tak?",
+  "Log likhte hain: how to save money for laptop",
+  "Ye likho: price, deadline, stipend. Monthly saving maango.",
+  "Kal 9:30: ek aur fix. Follow karo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v10-2027-01-12-c",
+  "durations": [
+   2.176,
+   4.395,
+   5.269,
+   3.115
+  ]
+ },
+ "series": "MONEY WITH AI #15",
+ "cta": "Kal 9:30 PM: 1 more fix. Follow.",
+ "follow": "Follow: 1 AI fix every night"
+}

@@ -1,0 +1,28 @@
+{
+ "hook": "CGPA 6.8. Target 7.5?",
+ "bad_prompt": "how to increase CGPA",
+ "bad_reply": "Study regularly, attend classes and focus on your weak subjects.",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "CGPA 6.8 after 4 sems, 4 sems left, equal credits. I want 7.5 at the end. What SGPA do I need each sem?",
+ "good_reply": "Needed: 8.2 average SGPA\nSem 5 to 8: 8.2 each\nOr 8.0, 8.2, 8.3, 8.3\nAssumes equal credits",
+ "caps": [
+  "CGPA 6.8, target 7.5?",
+  "Log likhte hain: how to increase CGPA",
+  "Ye likho: abhi ka CGPA, bache sem, target. Har sem ka SGPA maango.",
+  "Kal 9:30: laptop ka plan"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v10-2027-01-11-c",
+  "durations": [
+   3.328,
+   4.544,
+   6.912,
+   3.435
+  ]
+ },
+ "series": "EXAMS WITH AI #17",
+ "cta": "Kal 9:30 PM: Rs 30,000 laptop plan",
+ "follow": "Follow: 1 AI fix every night"
+}

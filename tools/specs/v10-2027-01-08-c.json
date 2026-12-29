@@ -1,0 +1,28 @@
+{
+ "series": "MONEY WITH AI #14",
+ "hook": "3 phone plans. Cheapest per GB?",
+ "bad_prompt": "best recharge plan",
+ "bad_reply": "Choose a plan that fits your data usage and budget.",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "A: Rs 299, 28 days, 1.5 GB/day. B: Rs 349, 28 days, 2 GB/day. C: Rs 859, 84 days, 2 GB/day. Cost per GB and per month?",
+ "good_reply": "A: Rs 7.1/GB, Rs 320/month\nB: Rs 6.2/GB, Rs 374/month\nC: Rs 5.1/GB, Rs 307/month\nCheapest: C",
+ "cta": "Kal 9:30 PM: GD tomorrow? 3 points",
+ "caps": [
+  "3 plan, sabse sasta kaunsa?",
+  "Log likhte hain: best recharge plan",
+  "Ye likho: teeno plan paste karo. Per GB aur per month cost maango.",
+  "Save karo, ghar ke group mein bhejo"
+ ],
+ "hook_size": 112,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v9-2027-01-04-a",
+  "durations": [
+   2.24,
+   3.989,
+   4.416,
+   2.368
+  ]
+ },
+ "follow": "Follow: 1 AI fix every night"
+}

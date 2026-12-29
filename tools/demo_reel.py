@@ -8,6 +8,7 @@ Sections (lengths follow the voice lines):
   1 bad  : "Most people type" + weak prompt + bland answer + stamp
   2 good : "Type this" + strong prompt typed + answer revealed line by line
   3 cta  : CTA on top, phone keeps the answer
+  v10 "follow": end-card follow line; "cta" can carry the next episode ("Kal 9:30 PM: ...").
   v9 "open": "split": frame 0 shows the weak answer (red WEAK tag) above the strong answer (green STRONG tag),
   a before vs after inside 1 phone, instead of prompt + answer.
 Captions: spec["caps"][i] (Roman Hinglish) for voice line i, words light up as the line plays.
@@ -186,7 +187,7 @@ def build(spec):
             top_text(d, spec.get("cta", "Save karo. Dost ko bhejo."), 180, 520, start=96)
             sc = pop(st + 0.25, t)
             if sc:
-                d.text((W // 2, 585), "Follow for 1 AI trick daily", font=BOLD(int(54 * min(1, sc))), fill=HALDI, anchor="mm")
+                d.text((W // 2, 585), spec.get("follow", "Follow for 1 AI trick daily"), font=BOLD(int(54 * min(1, sc))), fill=HALDI, anchor="mm")
             phone(d)
             y = PY0 + 130
             y += msg(d, y, spec["good_prompt"], fP, True, maxh=300) + 26
