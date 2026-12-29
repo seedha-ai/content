@@ -128,7 +128,22 @@ Why: followers 2 flat since 13 Dec after 115 posts. Content tweaks (demo v2, rin
 - Watch every reel's follows and profile visits (insights) and report followers gained per reel weekly.
 **Comment replies (owner agreed the approach 29 Dec):** reply only from @seedha.ai, only on our own posts, within a day; 1 or 2 short sentences in the commenter's language (English or Hinglish); thank, answer or add one useful next step, end with a small question when it fits; no links, no asking to DM, no promises, no personal details, at most 1 emoji. Skip spam, abuse, links, self-promotion, money or health questions beyond the reel's prompt, and anything about the owner. Every reply is public and goes out in the page's name, so the loop DRAFTS replies and never posts them; the drafts go in the report for a one-tap yes.
 **Outreach log:** 29 Dec owner sent 10 DMs (Zahid Shaik, Tech & Career, AI Tools Lab, AI Tools & News, Avyay Pratyush, Rohit Kumar, Sourav Mukherjee/@youcantoo.ai, Students of Shradha Maam, Artificial Intelligence - AI, Aarushi aka Tejaswi). AI Tools & News and Sourav: not delivered (account cannot receive messages). Replies 0, yes 0, Collab reels 0. One follow-up due 3 Jan for the other 8 (2 sample links, free reel, they approve).
-**Collabs:** 10 DM drafts (29 Dec) for the owner to send from @seedha.ai in the app; if a page says yes, build their reel first (they approve it), post as an Instagram Collab.
+**Collabs:** offer = we make a free 15-second reel for their audience, they approve it, it posts as an Instagram Collab on both pages. If a page says yes, build their reel first and send it for their approval.
+Outreach log (DM from @seedha.ai):
+| Date | Page | Size (29 Dec) | Status |
+|---|---|---|---|
+| 29 Dec | @aarushii.official | ~24.8K | sent |
+| 29 Dec | @ai.artificialintelligence.ai | ~34.4K | sent |
+| 29 Dec | @students_apna.college | ~99.5K | sent |
+| 29 Dec | @youcantoo.ai | ~119K | sent |
+| 29 Dec | @techyrohit.ai | ~120K | sent |
+| 29 Dec | @decodewithavyay | ~208K | sent |
+| 29 Dec | @uncover.ai | ~273K | sent |
+| 29 Dec | @toolslab.ai | 52.5K, Message open, bio invites collabs | drafted, to send |
+| 29 Dec | @typoengineer | 65.1K, Message open, bio invites collabs | drafted, to send |
+| 29 Dec | @tech.nerdd | 248K, Message open | drafted, to send |
+Skipped: @ai_communityy (no Message option), @the.ai.space (wrong page), @ai.innovator (no such page), @aiexposd and @techzminister (no Message option without following; we never follow).
+Follow up once, 5 days after the first DM, only if no reply. Never more than one follow-up.
 **Owner-only:** pin 3 best reels on the profile (13 Dec exam plan, 21 Dec Rs 2,000 meals, 28 Dec 68% attendance). Trending audio cannot be attached through the Instagram API; it would need the app.
 
 ## Experiment log
