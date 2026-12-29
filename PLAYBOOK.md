@@ -127,21 +127,21 @@ Why: followers 2 flat since 13 Dec after 115 posts. Content tweaks (demo v2, rin
 - Series as the reason to follow: keep series numbers counting; end the voice CTA with the next episode where natural.
 - Watch every reel's follows and profile visits (insights) and report followers gained per reel weekly.
 **Comment replies (owner agreed the approach 29 Dec):** reply only from @seedha.ai, only on our own posts, within a day; 1 or 2 short sentences in the commenter's language (English or Hinglish); thank, answer or add one useful next step, end with a small question when it fits; no links, no asking to DM, no promises, no personal details, at most 1 emoji. Skip spam, abuse, links, self-promotion, money or health questions beyond the reel's prompt, and anything about the owner. Every reply is public and goes out in the page's name, so the loop DRAFTS replies and never posts them; the drafts go in the report for a one-tap yes.
-**Outreach log:** 29 Dec owner sent 10 DMs (Zahid Shaik, Tech & Career, AI Tools Lab, AI Tools & News, Avyay Pratyush, Rohit Kumar, Sourav Mukherjee/@youcantoo.ai, Students of Shradha Maam, Artificial Intelligence - AI, Aarushi aka Tejaswi). AI Tools & News and Sourav: not delivered (account cannot receive messages). Replies 0, yes 0, Collab reels 0. One follow-up due 3 Jan for the other 8 (2 sample links, free reel, they approve).
 **Collabs:** offer = we make a free 15-second reel for their audience, they approve it, it posts as an Instagram Collab on both pages. If a page says yes, build their reel first and send it for their approval.
 Outreach log (DM from @seedha.ai):
 | Date | Page | Size (29 Dec) | Status |
 |---|---|---|---|
-| 29 Dec | @aarushii.official | ~24.8K | sent |
-| 29 Dec | @ai.artificialintelligence.ai | ~34.4K | sent |
-| 29 Dec | @students_apna.college | ~99.5K | sent |
-| 29 Dec | @youcantoo.ai | ~119K | sent |
-| 29 Dec | @techyrohit.ai | ~120K | sent |
-| 29 Dec | @decodewithavyay | ~208K | sent |
-| 29 Dec | @uncover.ai | ~273K | sent |
-| 29 Dec | @toolslab.ai | 52.5K, Message open, bio invites collabs | drafted, to send |
-| 29 Dec | @typoengineer | 65.1K, Message open, bio invites collabs | drafted, to send |
-| 29 Dec | @tech.nerdd | 248K, Message open | drafted, to send |
+| 29 Dec | @aarushii.official | ~24.8K | sent, follow-up due 3 Jan |
+| 29 Dec | @ai.artificialintelligence.ai | ~34.4K | sent, follow-up due 3 Jan |
+| 29 Dec | @students_apna.college | ~99.5K | sent, follow-up due 3 Jan |
+| 29 Dec | @youcantoo.ai | ~119K | undeliverable |
+| 29 Dec | @techyrohit.ai | ~120K | sent, follow-up due 3 Jan |
+| 29 Dec | @decodewithavyay | ~208K | sent, follow-up due 3 Jan |
+| 29 Dec | @uncover.ai | ~273K | undeliverable |
+| 29 Dec | @toolslab.ai | 52.5K, Message open, bio invites collabs | sent, follow-up due 3 Jan |
+| 29 Dec | @typoengineer | 65.1K, Message open, bio invites collabs | sent, follow-up due 3 Jan |
+| 29 Dec | @tech.nerdd | 248K, Message open | sent, follow-up due 3 Jan |
+Replies (29 Dec, inbox read): Tech & Career answered, paid promos only, asks budget; we have none, no reply needed unless owner wants one. AI Tools Lab thread shows our unpaid-both-sides answer already sent. 0 yes so far.
 Skipped: @ai_communityy (no Message option), @the.ai.space (wrong page), @ai.innovator (no such page), @aiexposd and @techzminister (no Message option without following; we never follow).
 Follow up once, 5 days after the first DM, only if no reply. Never more than one follow-up.
 **Owner-only:** pin 3 best reels on the profile (13 Dec exam plan, 21 Dec Rs 2,000 meals, 28 Dec 68% attendance). Trending audio cannot be attached through the Instagram API; it would need the app.
@@ -149,6 +149,7 @@ Follow up once, 5 days after the first DM, only if no reply. Never more than one
 ## Experiment log
 | Week | Change | Result |
 |---|---|---|
+| 29 Dec (daily, 2nd run) | Lesson: followers 2 flat 16 days, 0 follows on any reel. 28-a '68% attendance? Fix it.' reach 94, skip 62.2, watch 4.8 s (own number + finished answer, 2nd time it holds viewers) but 0 shares, 0 follows; 29-a 'Scholarship? Miss nothing.' reach 72 skip 91.1; 29-b README reach 14 skip 88.2. Holding viewers is not yet turning into follows. Competitor 29 Dec: @decodewithavyay (207k) 1.3k to 383k, face + named resource list + 'Comment Job' CTA; @techyrohit.ai (120k) 21k to 56k, face frame 0. News: Google AI Plus free for students, redeem by 31 Dec (blog.google/intl/en-in). Change: 30-c rebuilt (old had '[experiment]' placeholder on screen and a 'Viva tomorrow?' scenario hook, which failed before): 'Viva 9 AM. 10 questions.' v11, own number + finished Q list, EXAMS #12, voice v11-2026-12-30-c, next-ep end card; follow line added to 31 Dec and 1 Jan c captions. | 30 Dec: 30-c skip under 70, watch 3 s+, any follow? 3 Jan: 8 DM follow-ups. 8 Jan checkpoint under 15 followers: carousel-first. |
 | 29 Dec (weekly review, week 22 to 28 Dec, n20) | Followers 2 vs 2 last week; goal line 10 by 5 Jan: behind. Median reach 8 (prev 21), skip 91.6 (90.3), watch 1.4 s (1.7), shares 0 (3), saves 1 (4); 0 follows on every reel. Best by retention: 28-a 68% attendance (reach 49, skip 65.4, 3.5 s), 22-b Job SMS (66.7, 3.0 s, reach 3), 27-b salary (reach 52 but skip 94.6). Worst: 26-c say no (0 views), 24-c 6 hours (0), 23-c whole subject (1, skip 100): no own number, no deadline. object-v7 week n5 reach 10, skip 93.8, watch 1.1 s. Collabs: 10 DMs, 0 replies, 2 undeliverable. Built 6 to 12 Jan slot c (7, tag "next-ep"): 5 reused from held a/b (flat bill, 30-day placements, phone plans, GD, screen time; re-rendered with next-episode end card, held originals kept) + 2 new (CGPA 6.8 to 7.5 EXAMS #17, Rs 30,000 laptop MONEY #15). End card = "Kal 9:30 PM: <next fix>" + "Follow: 1 AI fix every night"; caption follow line. | 13 Jan: followers gained 6 to 12 Jan vs 2 to 5 Jan (no next-ep). 8 Jan checkpoint: under 15 followers, switch to carousel-first. 3 Jan: owner sends 8 DM follow-ups. |
 | 28 Dec (daily) | Lesson: followers 2 flat 13 days. 28-a demo-v3-ring '68% attendance? Fix it.' (COLLEGE #6, own-number problem plus finished answer) reach 49 at 8 h, skip 65.4, watch 3.5 s: best skip since 21 Dec Rs 2,000 meals, n=1. 27-b 'Salary question? Say this.' reach 52 but skip 94.6, watch 1.0 s (reach is not retention again); 27-a 10, 28-b v7 reach 1 at 1 h (too early). Competitor 28 Dec: @techyrohit.ai (120k) recent 26k to 56k (one 1.1M, one 549), @youcantoo.ai (119k) 4k to 29k. News: Google AI Plus student offer closes 31 Dec (blog.google/intl/en-in). Change: none to queue (28-c due under 3 h; 29-b v7 locked to 2 Jan; 29-a/c are the control; n=1 win is not a basis to void the test). Idea for 2 Jan batch: 'my own number + a fix' hooks like attendance 68%. | 29 Dec: does attendance-style personal-number hook repeat skip under 70? Judge v7 on 2 Jan. |
 | 27 Dec (daily) | Lesson: followers 2 flat 12 days; 21 to 27 Dec n20 median reach 9, skip 88.4, watch 1.4 s, 0 shares, 1 save (targets 50 / 80 / 3 s missed). Reach is not retention: 27-b 'Salary question? Say this.' reach 41 but skip 97.6, watch 0.9 s; 26-c 'Say no. Stay friends.' 0 views at 23 h (4th zero-view reel). By tag since 20 Dec: demo-v2 n16 reach 7.5 skip 89.8; object-v7 n4 reach 11.5 skip 90.7 watch 1.3 (no lift yet); demo-v8-number n2 skip 74.6 watch 2.1 (n too small). Competitor 27 Dec: @decodewithavyay (208k) reels 24k to 380k, @techyrohit.ai (120k) 26k to 1.1M, both 1 to 2 a week, we post 21. News: Google AI Plus student offer closes 31 Dec (blog.google/intl/en-in). Change: none to queue (28 Dec to 5 Jan built, voiced; a/c slots are the v7 control until 2 Jan, so rebuilding them would void the test; n too small to say any approach fails). | 28 Dec: judge v7 on 2 Jan; split-v9 on 6 Jan. If still skip 88+ and 0 shares, cut volume to fewer, better reels and test a face-less screen recording of a real tool. |

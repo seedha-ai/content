@@ -3,7 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "experiment": "demo-v4-deadline",
+ "experiment": "demo-v11-number",
  "series": "EXAMS WITH AI #12",
- "caption": "Viva tomorrow? Practise tonight with ChatGPT.\n\nCopy this prompt:\nAct as my viva examiner for <experiment>. Ask 1 question at a time. Correct me, then ask a harder one.\n\nSay your answers out loud. That is the part the viva tests.\n\nWhich subject is your viva? Comment it below.\n\nSave this. Send it to your lab partner.\n\nFollow @seedha.ai for 1 AI fix for student life, every night at 9:30.\n\n#viva #examprep #engineering #chatgpt #studytips #seedhaai"
+ "caption": "Viva at 9 AM? Practise 10 questions tonight with ChatGPT.\n\nCopy this prompt:\nMy viva is at 9 AM on [subject]. Ask me 10 questions, 1 at a time, easiest first. Correct me after each one.\n\nSay your answers out loud. That is the part the viva tests.\n\nWhich subject is your viva? Comment it below.\n\nSave this. Send it to your lab partner.\n\nFollow @seedha.ai for 1 AI fix for student life, every night at 9:30.\n\n#viva #examprep #engineering #chatgpt #studytips #seedhaai"
 }
