@@ -1,13 +1,79 @@
 {
- "at_ist": "2026-12-29 20:33",
+ "at_ist": "2026-12-30 20:32",
  "account": {
   "id": "17841480311440495",
   "followers_count": 2,
   "follows_count": 8,
-  "media_count": 118,
+  "media_count": 121,
   "username": "seedha.ai"
  },
  "posts": [
+  {
+   "id": "18105814805408433",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dhkp97FghDp/",
+   "timestamp": "2026-12-30T13:30:03+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "Any questions for us?",
+   "insights": {
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0,
+    "ig_reels_video_view_total_time": 0,
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18001880250052435",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/Dhj9VmST7ec/",
+   "timestamp": "2026-12-30T07:00:02+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "PG deposit not returned?",
+   "insights": {
+    "ig_reels_avg_watch_time": 606,
+    "reels_skip_rate": 100,
+    "ig_reels_video_view_total_time": 606,
+    "reach": 1,
+    "views": 1,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18170582797494663",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhiWtqwpd0S/",
+   "timestamp": "2026-12-29T16:00:04+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "hook": "New semester? 1 page.",
+   "insights": {
+    "ig_reels_avg_watch_time": 746,
+    "reels_skip_rate": 100,
+    "ig_reels_video_view_total_time": 1492,
+    "reach": 1,
+    "views": 2,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18005192832047586",
    "media_type": "VIDEO",
@@ -18,11 +84,11 @@
    "comments_count": 0,
    "hook": "Empty README? 2 minutes.",
    "insights": {
-    "ig_reels_avg_watch_time": 1762,
-    "reels_skip_rate": 88.2,
-    "ig_reels_video_view_total_time": 28199,
-    "reach": 14,
-    "views": 18,
+    "ig_reels_avg_watch_time": 1969,
+    "reels_skip_rate": 90.9,
+    "ig_reels_video_view_total_time": 43322,
+    "reach": 17,
+    "views": 23,
     "saved": 0,
     "shares": 0,
     "likes": 0,
@@ -40,11 +106,11 @@
    "comments_count": 0,
    "hook": "Scholarship? Miss nothing.",
    "insights": {
-    "ig_reels_avg_watch_time": 1338,
-    "reels_skip_rate": 91.1,
-    "ig_reels_video_view_total_time": 120461,
-    "reach": 72,
-    "views": 90,
+    "ig_reels_avg_watch_time": 1282,
+    "reels_skip_rate": 91.6,
+    "ig_reels_video_view_total_time": 137237,
+    "reach": 88,
+    "views": 108,
     "saved": 0,
     "shares": 0,
     "likes": 0,
@@ -2140,72 +2206,6 @@
     "likes": 0,
     "comments": 0,
     "total_interactions": 0
-   }
-  },
-  {
-   "id": "18197575390398757",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgNG7-FT19V/",
-   "timestamp": "2026-11-26T13:30:02+0000",
-   "like_count": 0,
-   "comments_count": 0,
-   "hook": "A free AI course with a Government of India certificate.",
-   "insights": {
-    "ig_reels_avg_watch_time": 2032,
-    "reels_skip_rate": 90.6,
-    "ig_reels_video_view_total_time": 65040,
-    "reach": 28,
-    "views": 36,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0
-   }
-  },
-  {
-   "id": "18122917051758849",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgMaTenSkkU/",
-   "timestamp": "2026-11-26T07:00:03+0000",
-   "like_count": 0,
-   "comments_count": 0,
-   "hook": "Your English is fine. You just need practice.",
-   "insights": {
-    "ig_reels_avg_watch_time": 3862,
-    "reels_skip_rate": 100,
-    "ig_reels_video_view_total_time": 23176,
-    "reach": 6,
-    "views": 8,
-    "saved": 1,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 1
-   }
-  },
-  {
-   "id": "17928145167447397",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgKiJEgpKRh/",
-   "timestamp": "2026-11-25T13:30:03+0000",
-   "like_count": 0,
-   "comments_count": 0,
-   "hook": "Learn AI basics in 30 days, free.",
-   "insights": {
-    "ig_reels_avg_watch_time": 1578,
-    "reels_skip_rate": 91.9,
-    "ig_reels_video_view_total_time": 97894,
-    "reach": 50,
-    "views": 71,
-    "saved": 1,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 1
    }
   }
  ]
