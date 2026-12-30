@@ -1,0 +1,19 @@
+{
+ "hook": "Rs 500 left. 10 days.",
+ "bad_prompt": "how to manage money",
+ "bad_reply": "Make a budget, track your expenses and avoid unnecessary spending.",
+ "bad_stamp": "Too vague.",
+ "good_prompt": "I have Rs 500 for 10 days. Rs 150 goes to recharge. Make a daily budget for food and travel.",
+ "good_reply": "Rs 500 - Rs 150 = Rs 350\nRs 35 a day, 10 days\nFood Rs 25 + travel Rs 10\nDone. Zero left on day 10",
+ "caps": [
+  "500 rupaye, 10 din?",
+  "Log likhte hain: how to manage money",
+  "Ye likho: rupaye, din, fixed kharcha. Roz ka budget maango.",
+  "Kal 9:30: ek aur fix. Follow karo"
+ ],
+ "hook_size": 112,
+ "voice": {"dir": "/tmp/content/voice/out", "id": "v12-2026-12-31-c", "durations": [1.707, 3.584, 4.8, 3.115]},
+ "series": "MONEY WITH AI #16",
+ "cta": "Kal 9:30 PM: 1 more fix. Follow.",
+ "follow": "Follow: 1 AI fix every night"
+}

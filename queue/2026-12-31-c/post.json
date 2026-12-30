@@ -3,7 +3,7 @@
  "files": [
   "reel.mp4"
  ],
- "experiment": "demo-v4-deadline",
- "series": "PROMPT UPGRADES #7",
- "caption": "Your plan has holes.\n\nCopy this prompt:\nHere is my plan: <paste>. List 3 ways it could fail, the most likely first, and 1 fix for each.\n\nWorks for study plans, projects and event plans.\n\nSave this. Send it to the friend with a new plan every Monday.\n\nFollow @seedha.ai for 1 AI fix for student life, every night at 9:30.\n\n#promptengineering #chatgpttips #studyplan #aiforstudents #productivity #seedhaai"
+ "experiment": "demo-v12-number",
+ "series": "MONEY WITH AI #16",
+ "caption": "Rs 500 left for 10 days? Ask ChatGPT for a daily budget.\n\nCopy this prompt:\nI have Rs 500 for 10 days. Rs 150 goes to recharge. Make a daily budget for food and travel.\n\nUse your own money, days and fixed costs.\n\nWhat is your month-end problem? Comment 1 word.\n\nFollow @seedha.ai for 1 AI fix for student life, every night at 9:30.\nSave this and send it to the friend who is broke by the 20th.\n\n#studentbudget #chatgpttips #savingmoney #hostellife #aiforstudents #seedhaai"
 }
