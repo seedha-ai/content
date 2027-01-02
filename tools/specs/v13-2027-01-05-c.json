@@ -1,0 +1,52 @@
+{
+ "hook": "Free AI course.\nGovt certificate.",
+ "series": "FREE FOR STUDENTS #3",
+ "site": "futureskillsprime.in",
+ "title": "YUVA AI for All (IndiaAI)",
+ "rows": [
+  [
+   "Cost",
+   "Free"
+  ],
+  [
+   "Length",
+   "About 4 hours"
+  ],
+  [
+   "Certificate",
+   "Government of India",
+   1
+  ]
+ ],
+ "s1_head": "What you learn",
+ "s1": [
+  "What AI is and how it works",
+  "Using AI to learn, create and plan",
+  "AI ethics and the future of AI"
+ ],
+ "s2_head": "How to join",
+ "s2": [
+  "Open futureskillsprime.in",
+  "Search YUVA AI for All",
+  "Sign up and start. No coding needed."
+ ],
+ "cta": "4 hours this week. Send to 1 friend.",
+ "caps": [
+  "Free AI course. Government ka certificate.",
+  "AI kya hai, kaise kaam karta hai. AI se padhna, banana, plan karna. Aur AI ethics.",
+  "FutureSkills Prime par YUVA AI for All search karo. Coding nahi chahiye.",
+  "Is hafte 4 ghante. Ek dost ko bhejo, follow karo."
+ ],
+ "follow": "Follow: 1 free thing every night",
+ "hook_size": 104,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v13-2027-01-05-c",
+  "durations": [
+   2.965,
+   5.973,
+   4.693,
+   3.669
+  ]
+ }
+}

@@ -84,6 +84,7 @@ Line 1 is the hook. Give the useful prompt in full so people copy and save it. N
 
 ## Never
 Never like, follow or comment from the user's personal profile. Never post anything unsourced about money, jobs or government schemes. Never put tokens in the repo; the repo is public.
+Never put a phone number, WhatsApp, email or any contact other than "DM us" in captions, bio, end cards or collab messages. All contact goes through Instagram DMs (owner, 29 Dec; "Display contact info" is off).
 
 ## 12 Dec reset (lead decision)
 Facts: followers 2 after 26 days and 65 posts. Median reach per reel fell from 50 (27 Nov to 4 Dec) to 6.5 (5 to 11 Dec). Skip rate about 93% in both weeks, watch 1.2 to 1.6 s. 0 shares in the last week.
@@ -145,6 +146,16 @@ Replies (30 Dec inbox read: no new replies, 0 yes). Replies (29 Dec, inbox read)
 Skipped: @ai_communityy (no Message option), @the.ai.space (wrong page), @ai.innovator (no such page), @aiexposd and @techzminister (no Message option without following; we never follow).
 Follow up once, 5 days after the first DM, only if no reply. Never more than one follow-up.
 **Owner-only:** pin 3 best reels on the profile (13 Dec exam plan, 21 Dec Rs 2,000 meals, 28 Dec 68% attendance). Trending audio cannot be attached through the Instagram API; it would need the app.
+
+## 2 Jan plan: FREE FOR STUDENTS (lead decision; overrides every older plan section and the routine prompts)
+Routine prompts were written before this section. Where a prompt or an older section disagrees with this one (reel format, topic, captions, follow line, judge date), follow this section. Never rewrite a free-v13 reel's hook, caption or video except to fix a fact that is wrong or an item that has closed.
+Why: 100 demo reels to 1 Jan, median reach 12, 0 follows, followers 3. object-v7 (24 to 31 Dec, n8): median reach 9, skip 89.2, watch 1.7 s, 0 shares, 1 save, same as the demo control: no lift, retired. Carousels and statics reach 0 to 1 at our size (18 Nov, 23 to 24 Dec), so no carousel-first. The reels that reached the most were free resources with a deadline: 31 Dec 'Free IIT courses' reach 124, 29 Dec 'Scholarship' 88.
+- From 3 Jan the nightly 9:30 PM reel is series "FREE FOR STUDENTS #n", made with tools/drop_reel.py (spec: hook with a line break, series, site, title, rows [label, value, hot], s1_head/s1, s2_head/s2, cta, follow, caps[4], voice). Frame 0 shows the official page's facts: what it is, FREE, the last date highlighted.
+- One real, free thing per reel for Indian students or freshers with a date that is still open: scholarship, free course, internship, hackathon, exam form, student offer. Check it on the official page or a government release the same day; put the source in the caption; never post an unchecked or expired item; if eligibility is narrow, say who it is for.
+- Voice Hinglish (Kokoro hf_alpha, lang hi, speed 1.15), hook line 3 s or less. Captions: searchable first line with the thing and the date, the facts as lines, source, a send-to-a-friend line, a 1-word comment question, "Follow @seedha.ai for 1 free thing for students, every night at 9:30.", 5 to 6 hashtags, no em dashes, no contact details.
+- 3 Jan PARAS scholarship (Rs 15,000/yr, by 7 Jan, Buddy4Study), 4 Jan NPTEL Jan-Apr 2027 (enrol free by 25 Jan), 5 Jan YUVA AI for All (free, about 4 h, Govt of India certificate). The demo reels they replaced are in bank/<date>-c-demo.
+- Distribution: collabs are the main lever. DMs are sent from @seedha.ai by Claude (coordinator, owner's Chrome), never by the owner. Aim 20 more pages of 1K to 30K followers this week. A Collab reel sets "collaborators": ["<handle>"] in post.json (scripts/publish.py sends the invite; they accept in the app; DM them to accept).
+- Judge on 9 Jan: followers gained 3 to 8 Jan vs 2 followers in the 3 weeks before, shares per reel (target 1+), reach vs median 12. If 0 follows after 6 drops, change again.
 
 ## Experiment log
 | Week | Change | Result |

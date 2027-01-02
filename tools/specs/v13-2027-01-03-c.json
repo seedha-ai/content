@@ -1,0 +1,52 @@
+{
+ "hook": "Rs 15,000 scholarship.\nApply by 7 Jan.",
+ "series": "FREE FOR STUDENTS #1",
+ "site": "buddy4study.com",
+ "title": "TATA AIA PARAS Scholarship 2026-27",
+ "rows": [
+  [
+   "Amount",
+   "Rs 15,000 a year"
+  ],
+  [
+   "Last date",
+   "7 January 2027",
+   1
+  ],
+  [
+   "Family income",
+   "Up to Rs 5 lakh a year"
+  ]
+ ],
+ "s1_head": "Who can apply",
+ "s1": [
+  "Women, SC/ST, disabled or transgender students",
+  "UG or PG in commerce, finance, management or data science",
+  "Family income up to Rs 5 lakh"
+ ],
+ "s2_head": "How to apply",
+ "s2": [
+  "Open buddy4study.com",
+  "Search PARAS scholarship",
+  "Keep 10th and 12th marksheets ready"
+ ],
+ "cta": "Send this to 1 friend in B.Com or BBA.",
+ "caps": [
+  "15,000 ki scholarship. 7 January tak.",
+  "Ladkiyan, SC ST, disabled ya transgender. Commerce ya management mein. Income 5 lakh tak.",
+  "Buddy4Study par PARAS scholarship search karo. Marksheet ready rakho.",
+  "B.Com wale dost ko bhejo. Roz raat 9:30, ek free cheez. Follow karo."
+ ],
+ "follow": "Follow: 1 free thing every night",
+ "hook_size": 104,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v13-2027-01-03-c",
+  "durations": [
+   2.795,
+   6.059,
+   4.523,
+   5.035
+  ]
+ }
+}

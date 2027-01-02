@@ -1,0 +1,52 @@
+{
+ "hook": "IIT courses. Free.\nEnrol by 25 Jan.",
+ "series": "FREE FOR STUDENTS #2",
+ "site": "nptel.ac.in",
+ "title": "NPTEL courses, Jan to Apr 2027",
+ "rows": [
+  [
+   "Enrolment",
+   "Free, closes 25 Jan, 5 PM",
+   1
+  ],
+  [
+   "Classes start",
+   "18 January 2027"
+  ],
+  [
+   "Certificate exam",
+   "Optional, paid, in Mar or Apr"
+  ]
+ ],
+ "s1_head": "Why it's worth it",
+ "s1": [
+  "Taught by IIT and IISc professors",
+  "Video lectures and weekly assignments",
+  "Many colleges give credits. Ask yours."
+ ],
+ "s2_head": "How to enrol",
+ "s2": [
+  "Open onlinecourses.nptel.ac.in",
+  "Pick 1 course for your subject",
+  "Sign up and enrol. It's free."
+ ],
+ "cta": "Pick 1 course, not 5. Send to your study group.",
+ "caps": [
+  "IIT courses, free. 25 January tak.",
+  "IIT ke professors padhate hain. Video lectures, har hafte assignment. Kai colleges credit bhi dete hain.",
+  "NPTEL ki site kholo, apne subject ka ek course chuno, free mein enrol karo.",
+  "Paanch nahi, ek course. Study group mein bhejo, follow karo."
+ ],
+ "follow": "Follow: 1 free thing every night",
+ "hook_size": 104,
+ "voice": {
+  "dir": "voice/out",
+  "id": "v13-2027-01-04-c",
+  "durations": [
+   2.773,
+   6.549,
+   5.867,
+   3.499
+  ]
+ }
+}

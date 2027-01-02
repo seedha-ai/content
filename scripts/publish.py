@@ -115,7 +115,10 @@ def prepare(f, ig):
             wait_ready(k); kids.append(k)
         c = call("POST", f"{ig}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": cap})["id"]
     elif t == "reel":
-        r = call("POST", f"{ig}/media", {"media_type": "REELS", "upload_type": "resumable", "caption": cap, "share_to_feed": "true"})
+        params = {"media_type": "REELS", "upload_type": "resumable", "caption": cap, "share_to_feed": "true"}
+        if post.get("collaborators"):  # Instagram Collab invite, up to 3 usernames; they accept in the app
+            params["collaborators"] = json.dumps(post["collaborators"][:3])
+        r = call("POST", f"{ig}/media", params)
         c = r["id"]
         blob = (f / post["files"][0]).read_bytes()
         call("POST", None, data=blob, url=r["uri"], headers={
